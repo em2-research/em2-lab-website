@@ -117,7 +117,7 @@
   }
 
   // The home-page film link carries the viewer's explicit request to play.
-  function playFilm(stage) {
+  function playFilm(stage, autoplay) {
     if (!stage || stage.querySelector('iframe')) return;
     var id = stage.getAttribute('data-youtube');
     if (!/^[A-Za-z0-9_-]{11}$/.test(id || '')) return;
@@ -126,15 +126,18 @@
     player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     player.allowFullscreen = true;
     player.referrerPolicy = 'strict-origin-when-cross-origin';
-    player.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&rel=0';
+    player.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=' + (autoplay === false ? '0' : '1') + '&playsinline=1&rel=0';
     stage.replaceChildren(player);
     stage.classList.add('is-playing');
-    player.focus();
+    if (autoplay !== false) player.focus();
   }
   document.addEventListener('click', function (e) {
     var btn = e.target.closest ? e.target.closest('.film-play') : null;
     if (btn) playFilm(btn.closest('.film-stage'));
   });
+  if (document.body.classList.contains('page-facilities')) {
+    playFilm(document.querySelector('.film-stage'), false);
+  }
   if (new URLSearchParams(location.search).get('play') === '1') {
     playFilm(document.querySelector('.film-stage'));
   }
