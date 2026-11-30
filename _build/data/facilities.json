@@ -1,0 +1,238 @@
+{
+  "title": "Where the experiments happen",
+  "lede": "We work in the **Materials Characterization Lab** of Penn State's Materials Research Institute, a shared user facility in the Millennium Science Complex. Its electron microscopes stand in quiet laboratories below ground.",
+  "lead_image": {
+    "src": "facilities/msc-corner.jpg",
+    "alt": "The corner of the Millennium Science Complex, where two wings meet over a garden",
+    "caption": "The Millennium Science Complex; the microscope laboratories are underground. Press play for the group's film (1 min 37 s, with sound)."
+  },
+  "note": "These are shared instruments of the Materials Characterization Lab (MCL). Training, access and rates are handled by the MCL: [mri.psu.edu/materials-characterization-lab](https://www.mri.psu.edu/materials-characterization-lab).",
+  "groups": [
+    {
+      "id": "tem",
+      "eyebrow": "MSC shared facility",
+      "title": "Transmission electron microscopes",
+      "intro": "Four Thermo Fisher instruments, from a double-corrected, monochromated 30–300 kV microscope to 200 kV workhorses for imaging, analysis and cryogenic work.",
+      "items": [
+        {
+          "name": "Spectra Ultra",
+          "maker": "Thermo Fisher Scientific",
+          "tags": [
+            "30–300 kV",
+            "Double Cs-corrected",
+            "Monochromated",
+            "4D-STEM"
+          ],
+          "specs": [
+            [
+              "Source",
+              "X-FEG"
+            ],
+            [
+              "Voltage",
+              "30–300 kV"
+            ],
+            [
+              "Correctors",
+              "Spherical-aberration correction in both TEM and STEM"
+            ],
+            [
+              "Monochromator",
+              "UltiMono, for EELS at energy resolution down to about 25 meV under optimized conditions"
+            ],
+            [
+              "EDS",
+              "Ultra-X detector"
+            ],
+            [
+              "Camera",
+              "Direct Electron Celeritas, an ultrafast direct electron detector for high-speed 4D-STEM"
+            ],
+            [
+              "Resolution",
+              "Sub-ångström: about 0.5 Å in STEM at 300 kV"
+            ]
+          ],
+          "text": "Atomic-resolution imaging, spectroscopy, strain mapping and electron ptychography."
+        },
+        {
+          "name": "Talos F200X G2",
+          "aka": "Talos X2",
+          "maker": "Thermo Fisher Scientific",
+          "tags": [
+            "80 / 200 kV",
+            "Super-X EDS",
+            "EELS",
+            "4D-STEM"
+          ],
+          "specs": [
+            [
+              "Source",
+              "X-FEG"
+            ],
+            [
+              "Voltage",
+              "80 and 200 kV"
+            ],
+            [
+              "Analysis",
+              "Super-X EDS and a Gatan EELS spectrometer"
+            ],
+            [
+              "Resolution",
+              "About 1.2 Å in TEM, 1.6 Å in STEM"
+            ]
+          ],
+          "text": "High-resolution imaging combined with elemental mapping, EELS analysis of chemistry and electronic structure, and 4D-STEM."
+        },
+        {
+          "name": "Talos F200X",
+          "maker": "Thermo Fisher Scientific",
+          "tags": [
+            "80 / 200 kV",
+            "Super-X EDS"
+          ],
+          "specs": [
+            [
+              "Source",
+              "X-FEG"
+            ],
+            [
+              "Voltage",
+              "80 and 200 kV"
+            ],
+            [
+              "Analysis",
+              "Super-X EDS"
+            ],
+            [
+              "Resolution",
+              "1.2 Å in TEM, 1.6 Å in STEM"
+            ]
+          ],
+          "text": "High-resolution imaging, elemental mapping and electron diffraction."
+        },
+        {
+          "name": "Talos F200C",
+          "maker": "Thermo Fisher Scientific",
+          "tags": [
+            "80 / 200 kV",
+            "EDS",
+            "Cryo-box"
+          ],
+          "specs": [
+            [
+              "Source",
+              "X-FEG"
+            ],
+            [
+              "Voltage",
+              "80 and 200 kV"
+            ],
+            [
+              "Analysis",
+              "EDS; cryo-box"
+            ],
+            [
+              "Resolution",
+              "1.4 Å in TEM, 1.6 Å in STEM"
+            ]
+          ],
+          "text": "High-resolution TEM and STEM imaging, cryogenic microscopy and electron diffraction."
+        }
+      ]
+    },
+    {
+      "id": "holders",
+      "eyebrow": "In situ",
+      "title": "TEM holders",
+      "intro": "The holder decides what can happen to a specimen while it is being watched: heat, gas, liquid, cold or mechanical load.",
+      "items": [
+        {
+          "name": "Liquid, gas, heating and biasing holders",
+          "maker": "Protochips",
+          "tags": [
+            "Liquid cell",
+            "Gas cell",
+            "MEMS heating",
+            "Biasing"
+          ],
+          "text": "Liquid-cell and gas-cell holders, a double-tilt MEMS heating holder and a biasing holder."
+        },
+        {
+          "name": "PI 95 TEM PicoIndenter",
+          "maker": "Bruker (Hysitron)",
+          "tags": [
+            "Mechanical deformation"
+          ],
+          "text": "In situ mechanical deformation inside the microscope: indentation, compression and, with push-to-pull devices, tension."
+        },
+        {
+          "name": "Cryogenic holders",
+          "maker": "Several",
+          "tags": [
+            "Cryo"
+          ],
+          "text": "Multiple cryogenic holders for cold-stage and cryo-transfer work."
+        },
+        {
+          "name": "Tomography holder",
+          "maker": "Fischione",
+          "tags": [
+            "High tilt"
+          ],
+          "text": "A high-tilt holder for electron tomography."
+        }
+      ]
+    },
+    {
+      "id": "fib",
+      "eyebrow": "Sample preparation",
+      "title": "Focused ion beams",
+      "intro": "Site-specific TEM lamellae, cross-sections and micromechanical test pieces are cut in the FIB.",
+      "items": [
+        {
+          "name": "Gallium FIB",
+          "maker": "Three instruments",
+          "tags": [
+            "Ga⁺"
+          ],
+          "text": "Three gallium focused ion beam instruments."
+        },
+        {
+          "name": "Plasma FIB",
+          "maker": "Two instruments",
+          "tags": [
+            "Plasma"
+          ],
+          "text": "Two plasma focused ion beam instruments, including one hot plasma FIB that is being installed."
+        }
+      ]
+    },
+    {
+      "id": "sem",
+      "eyebrow": "Imaging and mechanics",
+      "title": "Scanning electron microscopes",
+      "intro": "",
+      "items": [
+        {
+          "name": "Scanning electron microscopes",
+          "maker": "Thermo Fisher Scientific · three instruments",
+          "tags": [
+            "SEM"
+          ],
+          "text": "Three Thermo Fisher scanning electron microscopes."
+        },
+        {
+          "name": "FT-NMT04 nanomechanical testing system",
+          "maker": "FemtoTools",
+          "tags": [
+            "Micro-indentation",
+            "In situ SEM"
+          ],
+          "text": "A FemtoTools FT-NMT04 nanomechanical testing system for micro-indentation."
+        }
+      ]
+    }
+  ]
+}

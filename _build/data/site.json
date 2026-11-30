@@ -1,0 +1,221 @@
+{
+  "name": "(EM)² Lab",
+  "long_name": "Electron Microscopy for Extreme Materials Research Lab",
+  "institution": "The Pennsylvania State University",
+  "url": "https://www.em2-lab.com",
+  "description": "The (EM)² Lab at Penn State develops in-situ TEM and 4D-STEM electron microscopy to understand how materials corrode, deform and survive radiation.",
+  "lede": "We build electron microscopy methods that show, atom by atom, how materials corrode, deform and survive radiation. What we learn goes into materials for next-generation energy and transportation systems.",
+  "facts": [
+    "Penn State · Engineering Science and Mechanics",
+    "Materials Research Institute"
+  ],
+  "contact": {
+    "email": "yang@psu.edu",
+    "phone": "+1-814-865-5070",
+    "office": "N243 Millennium Science Complex",
+    "address": "University Park, PA 16802, USA"
+  },
+  "social": [
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=EFM16LQAAAAJ&hl=en"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/em2-research"
+    },
+    {
+      "label": "X / Twitter",
+      "url": "https://twitter.com/em2_lab"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/yang-yang-823181129"
+    }
+  ],
+  "affiliations": [
+    {
+      "label": "Engineering Science and Mechanics",
+      "url": "https://www.esm.psu.edu/"
+    },
+    {
+      "label": "Materials Research Institute",
+      "url": "https://www.mri.psu.edu/"
+    }
+  ],
+  "sponsors": {
+    "image": "site/sponsors-dark.png",
+    "names": [
+      "U.S. National Science Foundation",
+      "U.S. Department of Energy",
+      "Honda Research Institute USA"
+    ]
+  },
+  "recognition": [
+    {
+      "year": 2026,
+      "text": "*Nuclear News* 40 Under 40, American Nuclear Society",
+      "url": "https://www.ans.org/news/2026-11-02/article-8544/inni-announces-the-2026-40-under-40-honorees/",
+      "highlight": true
+    },
+    {
+      "year": 2026,
+      "text": "MIT Technology Review Innovators Under 35 China (2025)",
+      "url": "https://news.sciencenet.cn/htmlnews/2026/7/568961.shtm",
+      "highlight": true
+    },
+    {
+      "year": 2026,
+      "text": "TMS Early Career Faculty Fellow Award",
+      "url": "https://news.engr.psu.edu/2026/jin-miaomiao-yang-yang-tms-early--career-fellow.aspx",
+      "highlight": true
+    },
+    {
+      "year": 2025,
+      "text": "Penn State Rustum and Della Roy Innovation in Materials Research Award",
+      "url": "https://www.psu.edu/news/materials-research-institute/story/2025-roy-awards-recognize-materials-research-potential-far",
+      "highlight": true
+    },
+    {
+      "year": 2025,
+      "text": "Department of Energy (DOE) Early Career Research Program Award",
+      "url": "https://news.engr.psu.edu/2025/yang-yang-doe-early-career-award.aspx",
+      "highlight": true
+    },
+    {
+      "year": 2025,
+      "text": "TMS Young Leaders International Scholar – KIM Award",
+      "url": "https://www.psu.edu/news/materials-research-institute/story/penn-states-yang-yang-honored-atomic-level-understanding",
+      "highlight": true
+    },
+    {
+      "year": 2022,
+      "text": "National Science Foundation (NSF) CAREER Award",
+      "url": "https://news.engr.psu.edu/2022/yang-yang-nsf-career.aspx",
+      "highlight": true
+    }
+  ],
+  "beam_time": {
+    "url": "beam-time/",
+    "live_url": "https://www.em2-lab.com/beam-time/",
+    "title": "Beam Time!",
+    "text": "Our free browser game about transmission electron microscopy. You are the microscope, and you have five years to finish your PhD. Comes with TEM 101, a narrated film and fifteen short lessons on how a TEM works.",
+    "image": "beam-time/assets/img/cover.jpg"
+  },
+  "home_selected": [
+    46,
+    37,
+    34,
+    28
+  ],
+  "home_group_photo": {
+    "image": "MM2024.jpg",
+    "caption": "The group at Microscopy & Microanalysis 2024."
+  },
+  "advisee_awards": [
+    {
+      "year": 2026,
+      "text": "TMS AIME Henry DeWitt Smith Scholarship",
+      "who": "Yongwen Sun"
+    },
+    {
+      "year": 2026,
+      "text": "First Place, Oral Presentation Competition, ESM Today",
+      "who": "Lei Ding"
+    },
+    {
+      "year": 2026,
+      "text": "Second Place, Oral Presentation Competition, ESM Today",
+      "who": "Zhiyu Zhang"
+    },
+    {
+      "year": 2026,
+      "text": "Harry G. Miller Fellowship in Engineering",
+      "who": "Lei Ding"
+    },
+    {
+      "year": 2025,
+      "text": "Second Place, Annual CFN Image Contest, Brookhaven National Laboratory",
+      "who": "Lei Ding"
+    },
+    {
+      "year": 2025,
+      "text": "Second Place, Annual CFN Image Contest, Brookhaven National Laboratory",
+      "who": "Zhiyu Zhang"
+    },
+    {
+      "year": 2025,
+      "text": "First Place, Oral Presentation Competition, ESM Today",
+      "who": "Foster Feni"
+    },
+    {
+      "year": 2025,
+      "text": "Harry G. Miller Fellowship in Engineering",
+      "who": "Zhiyu Zhang"
+    },
+    {
+      "year": 2025,
+      "text": "TMS Student Travel Grant",
+      "who": "Yongwen Sun"
+    },
+    {
+      "year": 2024,
+      "text": "Best Poster Award, Materials Day 2024",
+      "who": "Yongwen Sun"
+    },
+    {
+      "year": 2024,
+      "text": "Rustum and Della Roy Award (one postdoc per year at Penn State)",
+      "who": "Ying Han"
+    },
+    {
+      "year": 2024,
+      "text": "Harry G. Miller Fellowship in Engineering",
+      "who": "Yongwen Sun"
+    },
+    {
+      "year": 2024,
+      "text": "Third Place, Oral Presentation Competition, ESM Today",
+      "who": "Foster Feni"
+    },
+    {
+      "year": 2023,
+      "text": "Best Intern, Idaho National Laboratory",
+      "who": "Jahangir K. Lodhi"
+    },
+    {
+      "year": 2023,
+      "text": "First Place, Oral Presentation Competition, ESM Today",
+      "who": "Jahangir K. Lodhi"
+    },
+    {
+      "year": 2022,
+      "text": "Joseph C. Conway Outstanding Teaching Assistant Award",
+      "who": "Zhiyu Zhang"
+    },
+    {
+      "year": 2022,
+      "text": "Third Place, Oral Presentation Competition, ESM Today",
+      "who": "Yongwen Sun"
+    }
+  ],
+  "journal_priority": [
+    "Nature",
+    "Science",
+    "Nature Materials",
+    "Nature Energy",
+    "Nature Electronics",
+    "Nature Nanotechnology",
+    "Nature Communications",
+    "Science Advances",
+    "Advanced Materials",
+    "Energy & Environmental Science",
+    "ACS Nano",
+    "Advanced Functional Materials",
+    "Nano Energy",
+    "Nano Today",
+    "Nano Letters",
+    "Acta Materialia",
+    "npj Computational Materials"
+  ]
+}

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>(EM)² Lab | Electron Microscopy for Extreme Materials, Penn State</title>
+<meta name="description" content="The (EM)² Lab at Penn State develops in-situ TEM and 4D-STEM electron microscopy to understand how materials corrode, deform and survive radiation.">
+<link rel="canonical" href="https://www.em2-lab.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="(EM)² Lab | Penn State">
+<meta property="og:title" content="(EM)² Lab | Electron Microscopy for Extreme Materials, Penn State">
+<meta property="og:description" content="The (EM)² Lab at Penn State develops in-situ TEM and 4D-STEM electron microscopy to understand how materials corrode, deform and survive radiation.">
+<meta property="og:url" content="https://www.em2-lab.com/">
+<meta property="og:image" content="https://www.em2-lab.com/assets/img/site/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@em2_lab">
+<meta name="theme-color" content="#080a0e">
+<link rel="icon" type="image/png" href="assets/img/site/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/site/touch-icon.png">
+<link rel="preload" href="assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css?v=a1925f0b">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="page-home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="top">
+  <div class="frame nav-row">
+    <a class="brand" href="./" aria-label="(EM)² Lab home">
+      <img src="assets/img/site/favicon.png" alt="" width="30" height="30">
+      <span class="brand-name">(EM)<sup>2</sup> Lab</span>
+      <span class="brand-sub">Penn State</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span><span></span></button>
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="Research/">Research</a><a href="Facilities/">Facilities</a><a href="Publication/">Publications</a><a href="Team/">Team</a><a href="News/">News</a><a href="Teaching/">Teaching</a><a href="Join-us/">Join us</a>
+      <a class="nav-beam" href="beam-time/">Beam Time <span aria-hidden="true">▸</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero" id="hero">
+  <canvas class="hero-scan" id="scan" aria-hidden="true"></canvas>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="frame hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Electron Microscopy for Extreme Materials Research Lab</p>
+      <h1><b>E</b>lectron <b>M</b>icroscopy <span>for</span> <b>E</b>xtreme <b>M</b>aterials</h1>
+      <p class="lede">We build electron microscopy methods that show, atom by atom, how materials corrode, deform and survive radiation. What we learn goes into materials for next-generation energy and transportation systems.</p>
+      <p class="cta">
+        <a class="btn btn-solid" href="Research/">Explore our research</a>
+        <a class="btn btn-film" href="film/"><span aria-hidden="true">▶</span> Watch the film</a>
+        <a class="btn" href="Publication/">Publications</a>
+        <a class="btn" href="Join-us/">Join us</a>
+      </p>
+    </div>
+    <aside class="detector" aria-label="Simulated diffraction detector">
+      <canvas id="nbed" width="220" height="220" aria-hidden="true"></canvas>
+      <dl class="readout">
+        <div><dt>Probe</dt><dd id="r-pos">0.0, 0.0 nm</dd></div>
+        <div><dt>Grain</dt><dd id="r-grain">G1</dd></div>
+        <div><dt>Rotation</dt><dd id="r-rot">0.0°</dd></div>
+        <div><dt>Strain</dt><dd id="r-strain">+0.00%</dd></div>
+      </dl>
+      <p class="detector-note">Simulated 4D-STEM scan of a polycrystal. Move the probe: every position has its own diffraction pattern.</p>
+    </aside>
+  </div>
+  <div class="frame hero-foot" aria-hidden="true"><span class="scalebar" id="scalebar">2 nm</span></div>
+</section>
+<section class="facts" aria-label="At a glance"><div class="frame"><ul><li>Penn State · Engineering Science and Mechanics</li><li>Materials Research Institute</li></ul></div></section>
+
+<section class="section" aria-labelledby="research-h">
+  <div class="frame">
+    <div class="section-head">
+      <p class="eyebrow">Research</p>
+      <h2 id="research-h">What the atoms do when materials are pushed to the limit</h2>
+      <p>Our core work is on extreme environments, chemical ordering and the methods to see both. The same microscopy supports collaborations in electronics, energy, sustainability and photonics.</p>
+    </div>
+    <div class="dir-grid"><a class="dir-card" href="Research/#extreme-environments">
+  <span class="dir-img"><img src="assets/img/diamond.jpg" alt="" loading="lazy" decoding="async"></span>
+  <span class="dir-body"><span class="label">Radiation · corrosion · mechanics</span>
+  <span class="dir-title">Extreme-environment materials</span>
+  <span class="dir-text">Defect dynamics, irradiation effects, mechanical behavior and corrosion in structural materials and nanostructures.</span></span>
+</a><a class="dir-card" href="Research/#chemical-ordering">
+  <span class="dir-img"><img src="assets/img/site/sro-pour.jpg" alt="" loading="lazy" decoding="async"></span>
+  <span class="dir-body"><span class="label">Short-range order · high-entropy alloys and oxides</span>
+  <span class="dir-title">Local chemical ordering and high-entropy materials</span>
+  <span class="dir-text">Short-range order, rejuvenation and mechanical behavior in high- and medium-entropy alloys.</span></span>
+</a><a class="dir-card" href="Research/#methods">
+  <span class="dir-img"><img src="assets/img/site/nbed.jpg" alt="" loading="lazy" decoding="async"></span>
+  <span class="dir-body"><span class="label">In situ TEM · 4D-STEM · Monte Carlo simulation</span>
+  <span class="dir-title">Characterization and simulation methods</span>
+  <span class="dir-text">In situ microscopy and 4D-STEM for strain, vacancies and defects, and fully 3D Monte Carlo simulation of radiation damage.</span></span>
+</a></div>
+    <div class="dir-grid dir-grid-small"><a class="dir-card dir-card-small" href="Research/#low-dimensional">
+  <span class="dir-img"><img src="assets/img/site/3d-integration.jpg" alt="" loading="lazy" decoding="async"></span>
+  <span class="dir-body"><span class="label">2D materials · transistors · 3D integration</span>
+  <span class="dir-title">Low-dimensional and nanoelectronic materials</span>
+  <span class="dir-text">2D materials growth, transistors, sensors, nanofabrication and integration architectures.</span></span>
+</a><a class="dir-card dir-card-small" href="Research/#energy">
+  <span class="dir-img"><img src="assets/img/site/lithium-leaching.jpg" alt="" loading="lazy" decoding="async"></span>
+  <span class="dir-body"><span class="label">Batteries · electrocatalysis</span>
+  <span class="dir-title">Energy and catalysis</span>
+  <span class="dir-text">Nanoscale characterization for battery materials, electrocatalysis and sustainable energy technologies.</span></span>
+</a><a class="dir-card dir-card-small" href="Research/#sustainable">
+  <span class="dir-img"><img src="assets/img/site/mycelium.jpg" alt="" loading="lazy" decoding="async"></span>
+  <span class="dir-body"><span class="label">Biomass · water · resources · air</span>
+  <span class="dir-title">Sustainable and bio-inspired materials</span>
+  <span class="dir-text">Biomass and waste turned into acoustic materials, water purification, lithium extraction and airborne particulates.</span></span>
+</a><a class="dir-card dir-card-small" href="Research/#quantum-photonic">
+  <span class="dir-img"><img src="assets/img/site/borate-stem.jpg" alt="" loading="lazy" decoding="async"></span>
+  <span class="dir-body"><span class="label">Electro-optic films · nonlinear optics</span>
+  <span class="dir-title">Quantum and photonic materials</span>
+  <span class="dir-text">Cryogenic electro-optic thin films, silicon-integrated electro-optic materials and high-entropy optical crystals.</span></span>
+</a></div>
+  </div>
+</section>
+
+<section class="section section-alt" aria-labelledby="covers-home-h">
+  <div class="frame">
+    <div class="section-head">
+      <p class="eyebrow">On the cover</p>
+      <h2 id="covers-home-h">Journal covers featuring our papers</h2>
+    </div>
+    <div class="covers"><article class="cover">
+  <a class="cover-art" href="https://www.nature.com/nmat/volumes/25/issues/5" aria-label="Nature Materials, May 2026 cover">
+    <span class="cover-fallback"><b>Nature Materials</b><i>May 2026</i><u>On the cover</u></span>
+    <img src="assets/img/covers/nature-materials-2026-05.jpg" alt="Cover of Nature Materials, May 2026" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+  </a>
+  <div class="cover-text">
+    <p class="label">Nature Materials · May 2026 · Front cover</p>
+    <h3><a href="https://www.nature.com/nmat/volumes/25/issues/5">Patterning with two-dimensional hard masks</a></h3>
+    <p class="cover-paper">Vol. 25, Issue 5. Paper: <a href="https://doi.org/10.1038/s41563-026-02524-7">Two-dimensional crystalline hard masks for high-aspect-ratio nanofabrication</a></p>
+    <p class="cover-credit">Cover image: Pranavram Venkatram and Ziheng Chen, Penn State. Cover design: Alex Whitworth. © Springer Nature.</p>
+  </div>
+</article><article class="cover">
+  <a class="cover-art" href="https://www.nature.com/nenergy/volumes/9/issues/12" aria-label="Nature Energy, December 2024 cover">
+    <span class="cover-fallback"><b>Nature Energy</b><i>December 2024</i><u>On the cover</u></span>
+    <img src="assets/img/covers/nature-energy-2024-12.jpg" alt="Cover of Nature Energy, December 2024" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+  </a>
+  <div class="cover-text">
+    <p class="label">Nature Energy · December 2024 · Front cover</p>
+    <h3><a href="https://www.nature.com/nenergy/volumes/9/issues/12">Harnessing the strengths of both worlds</a></h3>
+    <p class="cover-paper">Vol. 9, Issue 12. Paper: <a href="https://www.nature.com/articles/s41560-024-01615-6">Integrated polyanion-rocksalt cathodes with excess lithium and stabilized cycling</a></p>
+    <p class="cover-credit">Cover image: Zhongke Yunyan (Shandong) Information Technology Co., Ltd. Cover design: Thomas Phillips. © Springer Nature.</p>
+  </div>
+</article><article class="cover">
+  <a class="cover-art" href="https://www.nature.com/natelectron/volumes/7/issues/10" aria-label="Nature Electronics, October 2024 cover">
+    <span class="cover-fallback"><b>Nature Electronics</b><i>October 2024</i><u>On the cover</u></span>
+    <img src="assets/img/covers/nature-electronics-2024-10.jpg" alt="Cover of Nature Electronics, October 2024" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+  </a>
+  <div class="cover-text">
+    <p class="label">Nature Electronics · October 2024 · Front cover</p>
+    <h3><a href="https://www.nature.com/natelectron/volumes/7/issues/10">Two-dimensional devices stack up</a></h3>
+    <p class="cover-paper">Vol. 7, Issue 10. Paper: <a href="https://www.nature.com/articles/s41928-024-01251-8">Monolithic and heterogeneous three-dimensional integration of two-dimensional materials with high-density vias</a></p>
+    <p class="cover-credit">Cover image: Saptarshi Das and Subir Ghosh, Penn State. Cover design: Lauren Heslop. © Springer Nature.</p>
+  </div>
+</article></div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="selected-h">
+  <div class="frame">
+    <div class="section-head section-head-row">
+      <div><p class="eyebrow">Selected publications</p>
+      <h2 id="selected-h">Recent work led by the group</h2></div>
+      <a class="more" href="Publication/">All publications →</a>
+    </div>
+    <div class="pub-list"><article class="pub has-fig" id="pub-46" data-id="46" data-year="2025" data-topics="methods extreme" data-journal="Nano Today" data-flags="" data-search="in situ nanometer–resolution strain and orientation mapping for gas–solid reactions via precession–assisted four–dimensional scanning transmission electron microscopy yongwen sun, ying han, dan zhou, athanassios s. galanis, alejandro gomez–perez, ke wang, stavros nicolopoulos, hugo perez garza, yang yang nano today 2025">
+  <span class="pub-num" aria-hidden="true">46</span>
+  <div class="pub-body">
+    <h3 class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S1748013225001562">In situ nanometer–resolution strain and orientation mapping for gas–solid reactions via precession–assisted four–dimensional scanning transmission electron microscopy</a></h3>
+    <p class="pub-authors"><strong>Yongwen Sun</strong>, <strong>Ying Han</strong>, Dan Zhou, Athanassios S. Galanis, Alejandro Gomez–Perez, Ke Wang, Stavros Nicolopoulos, Hugo Perez Garza, <strong>Yang Yang</strong></p>
+    <p class="pub-venue"><i>Nano Today</i> 64, 102784 (2025)</p>
+    <ul class="pub-meta"><li><span class="chip" data-topic="methods" style="--c:#a895f5">Characterization &amp; simulation</span></li><li><span class="chip" data-topic="extreme" style="--c:#f5a524">Extreme environments</span></li></ul>
+  </div>
+  <button type="button" class="pub-fig" data-zoom="assets/img/NanoToday25.jpg" data-caption="Sun et al., Nano Today (2025)" aria-label="Enlarge figure"><img src="assets/img/NanoToday25.jpg" alt="Figure from Sun et al., Nano Today 2025" loading="lazy" decoding="async"></button>
+</article><article class="pub has-fig" id="pub-37" data-id="37" data-year="2024" data-topics="ordering" data-journal="Nature Communications" data-flags="press" data-search="ubiquitous short-range order in multi-principal element alloys ying han, hangman chen, yongwen sun, jian liu, shaolou wei, bijun xie, zhiyu zhang, yingxin zhu, meng li, judith yang, wen chen, penghui cao, yang yang nature communications 2024">
+  <span class="pub-num" aria-hidden="true">37</span>
+  <div class="pub-body">
+    <h3 class="pub-title"><a href="https://www.nature.com/articles/s41467-024-49606-1">Ubiquitous short-range order in multi-principal element alloys</a></h3>
+    <p class="pub-authors"><strong>Ying Han</strong>, Hangman Chen, <strong>Yongwen Sun</strong>, Jian Liu, Shaolou Wei, Bijun Xie, <strong>Zhiyu Zhang</strong>, <strong>Yingxin Zhu</strong>, Meng Li, Judith Yang, Wen Chen, Penghui Cao, <strong>Yang Yang</strong></p>
+    <p class="pub-venue"><i>Nature Communications</i> 15, 6486 (2024)</p>
+    <ul class="pub-meta"><li class="badge badge-press"><a href="https://www.psu.edu/news/materials-research-institute/story/atoms-advanced-alloys-find-preferred-neighbors-when-solidifying" title="Atoms in advanced alloys find preferred neighbors when solidifying">Penn State News ↗</a></li><li class="badge badge-press"><a href="https://physicsworld.com/a/short-range-order-always-appears-in-new-type-of-alloy/" title="Short-range order always appears in new type of alloy">Physics World ↗</a></li><li><span class="chip" data-topic="ordering" style="--c:#62cfe0">Chemical ordering &amp; high-entropy</span></li></ul>
+  </div>
+  <button type="button" class="pub-fig" data-zoom="assets/img/Han24NC.jpg" data-caption="Han et al., Nature Communications (2024)" aria-label="Enlarge figure"><img src="assets/img/Han24NC.jpg" alt="Figure from Han et al., Nature Communications 2024" loading="lazy" decoding="async"></button>
+</article><article class="pub has-fig" id="pub-34" data-id="34" data-year="2024" data-topics="ordering methods" data-journal="Nature Communications" data-flags="press" data-search="rejuvenation as the origin of planar defects in the crconi medium entropy alloy yang yang, sheng yin, qin yu, yingxin zhu, jun ding, ruopeng zhang, colin ophus, mark asta, robert ritchie, andrew minor nature communications 2024">
+  <span class="pub-num" aria-hidden="true">34</span>
+  <div class="pub-body">
+    <h3 class="pub-title"><a href="https://doi.org/10.1038/s41467-024-45696-z">Rejuvenation as the origin of planar defects in the CrCoNi medium entropy alloy</a></h3>
+    <p class="pub-authors"><strong>Yang Yang</strong>, Sheng Yin, Qin Yu, <strong>Yingxin Zhu</strong>, Jun Ding, Ruopeng Zhang, Colin Ophus, Mark Asta, Robert Ritchie, Andrew Minor</p>
+    <p class="pub-venue"><i>Nature Communications</i> 15, 1402 (2024)</p>
+    <ul class="pub-meta"><li class="badge badge-press"><a href="https://news.engr.psu.edu/2024/yang-yang-new-structural-insights-mechanical-alloys.aspx" title="New structural insights could lead to mechanical enhancement in alloys">Penn State Engineering ↗</a></li><li><span class="chip" data-topic="ordering" style="--c:#62cfe0">Chemical ordering &amp; high-entropy</span></li><li><span class="chip" data-topic="methods" style="--c:#a895f5">Characterization &amp; simulation</span></li></ul>
+  </div>
+  <button type="button" class="pub-fig" data-zoom="assets/img/NC_24_rejuvenation.jpg" data-caption="Yang et al., Nature Communications (2024)" aria-label="Enlarge figure"><img src="assets/img/NC_24_rejuvenation.jpg" alt="Figure from Yang et al., Nature Communications 2024" loading="lazy" decoding="async"></button>
+</article><article class="pub has-fig" id="pub-28" data-id="28" data-year="2023" data-topics="extreme methods" data-journal="Nature Communications" data-flags="press" data-search="one dimensional wormhole corrosion in metals yang yang, weiyue zhou, sheng yin, sarah y. wang, qin yu, matthew j. olszta, ya-qian zhang, steven e. zeltmann, mingda li, miaomiao jin, daniel k. schreiber, jim ciston, m. c. scott, john r. scully, robert o. ritchie, mark asta, ju li, michael p. short, andrew m. minor nature communications 2023">
+  <span class="pub-num" aria-hidden="true">28</span>
+  <div class="pub-body">
+    <h3 class="pub-title"><a href="https://www.nature.com/articles/s41467-023-36588-9">One Dimensional Wormhole Corrosion in Metals</a></h3>
+    <p class="pub-authors"><strong>Yang Yang</strong>†, Weiyue Zhou†, Sheng Yin, Sarah Y. Wang, Qin Yu, Matthew J. Olszta, Ya-Qian Zhang, Steven E. Zeltmann, Mingda Li, Miaomiao Jin, Daniel K. Schreiber, Jim Ciston, M. C. Scott, John R. Scully, Robert O. Ritchie, Mark Asta, Ju Li, Michael P. Short, Andrew M. Minor</p>
+    <p class="pub-venue"><i>Nature Communications</i> 14, 988 (2023)</p>
+    <ul class="pub-meta"><li class="badge badge-press"><a href="https://news.engr.psu.edu/2023/scientists-identify-new-mechanism-corrosion.aspx" title="Scientists identify new mechanism of corrosion">Penn State Engineering ↗</a></li><li><span class="chip" data-topic="extreme" style="--c:#f5a524">Extreme environments</span></li><li><span class="chip" data-topic="methods" style="--c:#a895f5">Characterization &amp; simulation</span></li></ul>
+  </div>
+  <button type="button" class="pub-fig" data-zoom="assets/img/Yang23NC.jpg" data-caption="Yang et al., Nature Communications (2023)" aria-label="Enlarge figure"><img src="assets/img/Yang23NC.jpg" alt="Figure from Yang et al., Nature Communications 2023" loading="lazy" decoding="async"></button>
+</article></div>
+  </div>
+</section>
+
+<section class="section section-alt" aria-labelledby="news-h">
+  <div class="frame">
+    <div>
+      <div class="section-head section-head-row">
+        <div><p class="eyebrow">News</p><h2 id="news-h">Latest from the lab</h2></div>
+        <a class="more" href="News/">All news →</a>
+      </div>
+      <div class="news-list news-compact"><article class="news-item" data-cat="award" data-year="2026">
+  <p class="news-meta"><time datetime="2026-11-02">Nov 2, 2026</time><span class="news-cat">Awards &amp; honors</span></p>
+  <div class="news-body"><p><em>Nuclear News</em> named Prof. Yang Yang to its <a href="https://www.ans.org/news/2026-11-02/article-8544/inni-announces-the-2026-40-under-40-honorees/">2026 40 Under 40 list</a>.</p></div>
+</article><article class="news-item" data-cat="award" data-year="2026">
+  <p class="news-meta"><time datetime="2026-07-25">Jul 25, 2026</time><span class="news-cat">Awards &amp; honors</span></p>
+  <div class="news-body"><p>Prof. Yang Yang was named one of <a href="https://www.innovatorsunder35.com/regions/china/">MIT Technology Review’s Innovators Under 35 China</a> for 2025.</p></div>
+</article><article class="news-item" data-cat="award" data-year="2026">
+  <p class="news-meta"><time datetime="2026-06-11">Jun 11, 2026</time><span class="news-cat">Awards &amp; honors</span></p>
+  <div class="news-body"><p>Congratulations to Yongwen Sun on receiving the <a href="https://www.tms.org/portal/Professional_Development/Honors___Awards/AIME_Henry_deWitt_Smith_Scholarship.aspx/1000">TMS/AIME Henry DeWitt Smith Scholarship</a>!</p></div>
+</article><article class="news-item" data-cat="award" data-year="2026">
+  <p class="news-meta"><time datetime="2026-04-11">Apr 11, 2026</time><span class="news-cat">Awards &amp; honors</span></p>
+  <div class="news-body"><p>Congratulations to Lei Ding and Zhiyu Zhang on winning first and second place, respectively, in the oral presentation competition at ESM Today 2026!</p></div>
+</article><article class="news-item" data-cat="research" data-year="2026">
+  <p class="news-meta"><time datetime="2026-03-10">Mar 10, 2026</time><span class="news-cat">Papers &amp; press</span></p>
+  <div class="news-body"><p>An atom-thin crystal could help solve a chip manufacturing problem. Check our collaborative paper in <a href="https://doi.org/10.1038/s41563-026-02524-7"><em>Nature Materials</em></a>, as well as the <a href="https://www.psu.edu/news/materials-research-institute/story/atom-thin-material-could-help-solve-chip-manufacturing-problem">Penn State News</a>.</p></div>
+</article></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="join-h">
+  <div class="frame duo">
+    <a class="feature" href="Join-us/">
+      <img src="assets/img/MM2024.jpg" alt="The group at Microscopy &amp; Microanalysis 2024." loading="lazy" decoding="async">
+      <span class="feature-text"><span class="label">Join us</span>
+      <span class="feature-title" id="join-h">Openings for Ph.D. students and undergraduate researchers</span>
+      <span class="dir-text">We welcome students from physics, chemistry, materials science and mechanical engineering who like experiments and are willing to code.</span>
+      <span class="more">How to apply →</span></span>
+    </a>
+    <a class="feature" href="beam-time/">
+      <img src="beam-time/assets/img/cover.jpg" alt="Beam Time! You are the microscope. Survive your PhD." loading="lazy" decoding="async">
+      <span class="feature-text"><span class="label">Outreach · free browser game</span>
+      <span class="feature-title">Learn how a TEM works by playing one</span>
+      <span class="dir-text">Our free browser game about transmission electron microscopy. You are the microscope, and you have five years to finish your PhD. Comes with TEM 101, a narrated film and fifteen short lessons on how a TEM works.</span>
+      <span class="more">Play Beam Time ▸</span></span>
+    </a>
+  </div>
+</section>
+
+<section class="section section-tight" aria-label="Sponsors">
+  <div class="frame sponsors">
+    <p class="label">Our research is supported by</p>
+    <img src="assets/img/site/sponsors-dark.png" alt="U.S. National Science Foundation, U.S. Department of Energy, Honda Research Institute USA" width="938" height="238" loading="lazy">
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="frame footer-grid">
+    <div class="footer-about">
+      <p class="footer-brand">(EM)<sup>2</sup> Lab</p>
+      <p>Electron Microscopy for Extreme Materials Research Lab</p>
+      <p class="footer-addr">N243 Millennium Science Complex<br>The Pennsylvania State University<br>University Park, PA 16802, USA</p>
+      <p><a href="mailto:yang@psu.edu">yang@psu.edu</a><br>+1-814-865-5070</p>
+    </div>
+    <div>
+      <p class="label">Site</p>
+      <ul><li><a href="Research/">Research</a></li><li><a href="Facilities/">Facilities</a></li><li><a href="Publication/">Publications</a></li><li><a href="Team/">Team</a></li><li><a href="News/">News</a></li><li><a href="Teaching/">Teaching</a></li><li><a href="Join-us/">Join us</a></li><li><a href="beam-time/">Beam Time</a></li></ul>
+    </div>
+    <div>
+      <p class="label">Elsewhere</p>
+      <ul><li><a href="https://scholar.google.com/citations?user=EFM16LQAAAAJ&amp;hl=en" rel="me noopener">Google Scholar</a></li><li><a href="https://github.com/em2-research" rel="me noopener">GitHub</a></li><li><a href="https://twitter.com/em2_lab" rel="me noopener">X / Twitter</a></li><li><a href="https://linkedin.com/in/yang-yang-823181129" rel="me noopener">LinkedIn</a></li></ul>
+    </div>
+    <div>
+      <p class="label">Penn State</p>
+      <ul><li><a href="https://www.esm.psu.edu/" rel="noopener">Engineering Science and Mechanics</a></li><li><a href="https://www.mri.psu.edu/" rel="noopener">Materials Research Institute</a></li></ul>
+    </div>
+  </div>
+  <div class="frame footer-base">
+    <p>© 2026 (EM)<sup>2</sup> Research Lab, The Pennsylvania State University</p>
+    <p><a href="#top">Back to top ↑</a></p>
+  </div>
+</footer>
+<dialog class="lightbox" id="lightbox" aria-label="Figure">
+  <button type="button" class="lightbox-close" aria-label="Close">×</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</dialog>
+<script src="assets/js/analytics.js?v=8ea28af4" defer></script><script src="assets/js/site.js?v=6f1a4b3e" defer></script><script src="assets/js/hero.js?v=ead84886" defer></script>
+</body>
+</html>

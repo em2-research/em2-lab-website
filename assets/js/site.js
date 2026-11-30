@@ -1,0 +1,134 @@
+/* (EM)² Lab: shared behaviour for every page. No dependencies. */
+(function () {
+  'use strict';
+  function each(sel, fn, root) { Array.prototype.forEach.call((root || document).querySelectorAll(sel), fn); }
+
+  /* figures that fail to load (for example an old externally hosted image) are removed, not left broken */
+  function dropBroken(img) {
+    if (img.closest('.cover-art')) { img.remove(); return; }   /* the styled cover tile underneath shows instead */
+    var holder = img.closest('.pub-fig, .news-fig, .plate');
+    if (!holder) return;
+    var pub = holder.closest('.pub');
+    if (pub) pub.classList.remove('has-fig');
+    var figs = holder.parentElement;
+    holder.remove();
+    if (figs && figs.classList.contains('news-figs') && !figs.children.length) figs.remove();
+  }
+
+  /* ---- bound once, on the document ---- */
+  document.addEventListener('error', function (e) {
+    if (e.target && e.target.tagName === 'IMG') dropBroken(e.target);
+  }, true);
+
+  var box = document.getElementById('lightbox');
+  if (box && typeof box.showModal === 'function') {
+    var boxImg = box.querySelector('img');
+    var boxCap = box.querySelector('figcaption');
+    document.addEventListener('click', function (e) {
+      var t = e.target.closest('[data-zoom]');
+      if (!t || box.open) return;
+      boxImg.src = t.getAttribute('data-zoom');
+      boxImg.alt = (t.querySelector('img') || {}).alt || '';
+      boxCap.textContent = t.getAttribute('data-caption') || '';
+      box.showModal();
+    });
+    box.addEventListener('click', function (e) {
+      if (e.target === box || e.target.closest('.lightbox-close')) box.close();
+    });
+  }
+
+  document.addEventListener('click', function (e) {          /* long author lists: click to expand */
+    var a = e.target.closest('.pub-authors');
+    if (a) a.classList.toggle('open');
+  });
+
+  /* ---- bound to the elements of the current page ---- */
+  function init() {
+    var toggle = document.querySelector('.nav-toggle');
+    var links = document.getElementById('nav-links');
+    if (toggle && links) {
+      toggle.addEventListener('click', function () {
+        var open = links.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+
+    each('img', function (img) {
+      if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) dropBroken(img);
+    });
+
+    each('.fig[data-hover]', function (fig) {                /* research figures with an animation */
+      var img = fig.querySelector('img');
+      var still = img.getAttribute('src');
+      fig.addEventListener('pointerenter', function (e) {
+        if (e.pointerType === 'mouse') img.src = fig.getAttribute('data-hover');
+      });
+      fig.addEventListener('pointerleave', function () { img.src = still; });
+    });
+
+    each('.portrait[data-alt]', function (p) {               /* team portraits: second photo on hover, focus or tap */
+      p.tabIndex = 0;
+      function ensure() {
+        if (p.querySelector('.alt')) return;
+        var alt = new Image();
+        alt.className = 'alt';
+        alt.alt = '';
+        alt.src = p.getAttribute('data-alt');
+        p.appendChild(alt);
+      }
+      p.addEventListener('pointerenter', ensure);
+      p.addEventListener('focus', ensure);
+      p.addEventListener('click', function () { ensure(); p.classList.toggle('flip'); });
+    });
+
+    var sw = document.getElementById('news-switch');          /* news page: lab news or press coverage */
+    if (sw) {
+      var panels = { lab: document.getElementById('panel-lab'), press: document.getElementById('press') };
+      var show = function (name) {
+        panels.lab.hidden = name !== 'lab';
+        panels.press.hidden = name !== 'press';
+        each('button', function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-panel') === name ? 'true' : 'false'); }, sw);
+      };
+      sw.addEventListener('click', function (e) {
+        var b = e.target.closest('button[data-panel]');
+        if (b) show(b.getAttribute('data-panel'));
+      });
+      show(location.hash === '#press' ? 'press' : 'lab');
+    }
+
+    var filters = document.getElementById('news-filters');   /* news filter */
+    if (filters) {
+      filters.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-cat]');
+        if (!btn) return;
+        var cat = btn.getAttribute('data-cat');
+        each('[data-cat]', function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); }, filters);
+        each('.news-year', function (year) {
+          var shown = 0;
+          each('.news-item', function (item) {
+            var on = cat === 'all' || item.getAttribute('data-cat') === cat;
+            item.hidden = !on;
+            if (on) shown++;
+          }, year);
+          year.hidden = shown === 0;
+        });
+      });
+    }
+  }
+
+  // the film: its cover is a picture; the video file is only fetched when the button is pressed
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('.film-play') : null;
+    if (!btn) return;
+    var stage = btn.closest('.film-stage'), img = stage.querySelector('img'), v = document.createElement('video');
+    v.controls = true; v.autoplay = true; v.playsInline = true; v.preload = 'auto';
+    if (img) v.poster = img.currentSrc || img.src;
+    v.src = stage.getAttribute('data-video');
+    stage.textContent = ''; stage.appendChild(v); stage.classList.add('is-playing');
+    var p = v.play(); if (p && p.catch) p.catch(function () { /* the controls are there */ });
+    v.focus();
+  });
+
+  window.EM2 = { init: init };
+  init();
+})();

@@ -1,0 +1,139 @@
+{
+  "pi": {
+    "name": "Prof. Yang Yang",
+    "role": "Principal Investigator",
+    "title": "Associate Professor, Department of Engineering Science and Mechanics and Materials Research Institute, The Pennsylvania State University",
+    "photo": "YangYang.jpg",
+    "photo_alt": "YY.jpg",
+    "email": "yang@psu.edu",
+    "phone": "+1-814-865-5070",
+    "office": "N243, Millennium Science Complex",
+    "links": [
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=EFM16LQAAAAJ&hl=en"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/yang-yang-823181129"
+      },
+      {
+        "label": "Personal website",
+        "url": "http://yang.mit.edu"
+      },
+      {
+        "label": "PSU directory",
+        "url": "https://www.esm.psu.edu/department/directory-detail-g.aspx?q=yan5018"
+      }
+    ],
+    "bio": "Dr. Yang joined The Pennsylvania State University (University Park) in June 2021 as an assistant professor. He conducted postdoctoral research at the National Center for Electron Microscopy (NCEM) at Lawrence Berkeley National Laboratory from January 2019 to May 2021. He received his Ph.D. from the Department of Nuclear Science and Engineering at MIT in 2019. During his Ph.D. he spent more than two years as a visiting student at the Center for Functional Nanomaterials (CFN) at Brookhaven National Laboratory, running in-situ environmental transmission electron microscopy studies. He received a B.Eng. from the University of Science and Technology of China (USTC) in 2012."
+  },
+  "groups": [
+    {
+      "id": "grads",
+      "title": "Graduate students",
+      "members": [
+        {
+          "name": "Foster Korsi Feni",
+          "background": "M.Sc.Eng., Southern University and A&M College",
+          "note": "Co-advised by [Prof. Reginald Hamilton](https://www.esm.psu.edu/department/directory-detail-g.aspx?q=RFH13)",
+          "research": "Shape memory alloys",
+          "office": "Millennium Science Complex",
+          "photo": "Foster.jpg"
+        },
+        {
+          "name": "Lei Ding",
+          "background": "M.Sc.Eng., Xi'an Jiaotong University",
+          "research": "Corrosion",
+          "office": "Millennium Science Complex",
+          "photo": "LD-2.jpg",
+          "photo_alt": "LD-1.jpg"
+        },
+        {
+          "name": "Yongwen Sun",
+          "background": "B.Eng., University of Science and Technology of China",
+          "research": "4D-STEM",
+          "office": "Millennium Science Complex",
+          "photo": "Yongwen.jpg",
+          "photo_alt": "Yongwen2.jpg"
+        },
+        {
+          "name": "Zhiyu Zhang",
+          "background": "B.Eng. & M.Sc.Eng., The Pennsylvania State University",
+          "research": "Nanomechanics, modeling of ion irradiation",
+          "office": "Millennium Science Complex",
+          "photo": "Zhiyu-0.jpg",
+          "photo_alt": "Zhiyu-1.jpg"
+        },
+        {
+          "name": "Yingxin Zhu",
+          "background": "B.Eng., City University of Hong Kong",
+          "research": "Elastic strain engineering",
+          "office": "Millennium Science Complex",
+          "photo": "Yingxin-0.jpg",
+          "photo_alt": "Yingxin-1.jpg"
+        }
+      ]
+    }
+  ],
+  "alumni": [
+    {
+      "name": "Dr. Ying Han",
+      "background": "Ph.D., City University of Hong Kong",
+      "research": "In-situ TEM, nanomechanics",
+      "photo": "YingHan.jpg",
+      "photo_alt": "Ying.jpg",
+      "time": "Postdoctoral researcher, 2021–2024"
+    },
+    {
+      "name": "M. Jahangir Khan Lodhi",
+      "background": "M.Sc.Eng., Central Michigan University",
+      "note": "Co-advised by [Prof. Elzbieta Sikora](https://www.esm.psu.edu/department/directory-detail-g.aspx?q=EXS36)",
+      "research": "Corrosion, additive manufacturing",
+      "photo": "Jahangir.jpg",
+      "photo_alt": "Jahangir2.jpg",
+      "time": "Ph.D. student, 2022–2024. The first Ph.D. graduate of the group."
+    },
+    {
+      "name": "Hyeonwoo Kim",
+      "background": "Visiting Ph.D. student from Hanyang University, South Korea",
+      "note": "Co-advised by Prof. Yang Yang, [Prof. Mia Jin](https://www.nuce.psu.edu/department/directory-detail-g.aspx?q=mjj5508) and [Prof. Sangtae Kim](https://scholar.google.com/citations?user=Djhzk_UAAAAJ&hl=en)",
+      "research": "Modeling of irradiation damage in metals and alloys",
+      "photo": "HK.jpg",
+      "photo_alt": "HK2.jpg",
+      "time": "Visiting Ph.D. student, January–June 2023"
+    },
+    {
+      "name": "Ulises Henriquez",
+      "background": "Nuclear Engineering, The Pennsylvania State University",
+      "research": "Green steelmaking",
+      "photo": "Ulises.jpg",
+      "photo_alt": "Ulises-volcano.jpg",
+      "time": "Undergraduate researcher"
+    },
+    {
+      "name": "Yiwei Pu",
+      "background": "Mechanical Engineering, The Pennsylvania State University",
+      "research": "Corrosion",
+      "photo": "Yiwei-2.jpg",
+      "photo_alt": "Yiwei.jpg",
+      "time": "Undergraduate researcher"
+    },
+    {
+      "name": "Justin Darren Rech",
+      "background": "Engineering Science and Mechanics, The Pennsylvania State University",
+      "research": "Nanomechanics",
+      "time": "Undergraduate researcher, 2022–2023",
+      "now": "Project Engineer at Granite Construction",
+      "photo": "Justin1.jpg",
+      "photo_alt": "Justin2.jpg"
+    },
+    {
+      "name": "Capstone Project Team, Fall 2021",
+      "background": "Madeline Cannon (MatSE), Weipeng Hu (CMPSC), Joshua Haines (CMPSC), Jack Jenny (ME), Arpit Singla (CMPSC), Shuhao Xu (CMPSC) and Qifan Yang (CMPSC)",
+      "note": "Co-advised by [Prof. Mia Jin](https://www.nuce.psu.edu/department/directory-detail-g.aspx?q=mjj5508)",
+      "research": "Machine-learning-enabled classification of material defects in transmission electron microscopy images",
+      "photo": "CapstoneFA21_icon.jpg"
+    }
+  ]
+}

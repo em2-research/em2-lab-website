@@ -1,0 +1,38 @@
+[
+  {
+    "id": "natmat-2026-05",
+    "journal": "Nature Materials",
+    "issue": "May 2026",
+    "volume": "Vol. 25, Issue 5",
+    "headline": "Patterning with two-dimensional hard masks",
+    "pub": 55,
+    "image": "covers/nature-materials-2026-05.jpg",
+    "issue_url": "https://www.nature.com/nmat/volumes/25/issues/5",
+    "credit": "Cover image: Pranavram Venkatram and Ziheng Chen, Penn State. Cover design: Alex Whitworth. © Springer Nature.",
+    "position": "Front cover"
+  },
+  {
+    "id": "natenergy-2024-12",
+    "journal": "Nature Energy",
+    "issue": "December 2024",
+    "volume": "Vol. 9, Issue 12",
+    "headline": "Harnessing the strengths of both worlds",
+    "pub": 38,
+    "image": "covers/nature-energy-2024-12.jpg",
+    "issue_url": "https://www.nature.com/nenergy/volumes/9/issues/12",
+    "credit": "Cover image: Zhongke Yunyan (Shandong) Information Technology Co., Ltd. Cover design: Thomas Phillips. © Springer Nature.",
+    "position": "Front cover"
+  },
+  {
+    "id": "natelectron-2024-10",
+    "journal": "Nature Electronics",
+    "issue": "October 2024",
+    "volume": "Vol. 7, Issue 10",
+    "headline": "Two-dimensional devices stack up",
+    "pub": 39,
+    "image": "covers/nature-electronics-2024-10.jpg",
+    "issue_url": "https://www.nature.com/natelectron/volumes/7/issues/10",
+    "credit": "Cover image: Saptarshi Das and Subir Ghosh, Penn State. Cover design: Lauren Heslop. © Springer Nature.",
+    "position": "Front cover"
+  }
+]

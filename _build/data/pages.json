@@ -1,0 +1,103 @@
+{
+  "join": {
+    "title": "Join us",
+    "lede": "We use advanced electron microscopy to watch physical and chemical processes in materials at nanometre and atomic resolution, to understand why some materials perform so well and why others fail. The goal is the mechanistic insight that leads to better materials.",
+    "challenges_title": "Research directions",
+    "challenges": [
+      {
+        "title": "AI-enabled, automated and high-throughput materials characterization",
+        "text": "Automated, AI-driven TEM workflows that collect and analyze data at scale for quantitative materials characterization."
+      },
+      {
+        "title": "Materials under extreme environments",
+        "text": "Defect dynamics, irradiation effects, mechanical behavior and corrosion in materials that face heat, radiation, corrosive media and stress together."
+      },
+      {
+        "title": "Advanced 4D-STEM for quantitative defect analysis",
+        "text": "4D-STEM and in situ microscopy methods that measure strain, vacancies and defects quantitatively."
+      },
+      {
+        "title": "Local ordering in nonequilibrium materials",
+        "text": "Short-range order in high- and medium-entropy alloys and other materials away from equilibrium: how it forms, how it changes, and how it affects properties."
+      }
+    ],
+    "fit": "Our work is interdisciplinary and draws on physics, chemistry, materials science and mechanical engineering. We welcome self-motivated students from any of these fields. Besides experiments, daily work involves a lot of Python (NumPy, Matplotlib, some machine learning) for data analysis, so an interest in learning to code matters.",
+    "openings": [
+      {
+        "title": "Prospective Ph.D. students",
+        "text": "We currently have one opening for a Ph.D. student. Please send a CV to Prof. Yang by email."
+      },
+      {
+        "title": "Undergraduate researchers",
+        "text": "Junior and senior students with a background in science or engineering are welcome to join us. Please send a CV to Prof. Yang by email."
+      }
+    ],
+    "links": [
+      {
+        "label": "How to apply to the Ph.D. program in Engineering Science and Mechanics",
+        "url": "https://www.esm.psu.edu/academics/graduate/how-to-apply.aspx"
+      },
+      {
+        "label": "J-1 English proficiency requirements for postdocs and interns",
+        "url": "https://eppic.la.psu.edu/j-1-scholars/english-proficiency-requirements-for-j-1-scholars/"
+      }
+    ]
+  },
+  "teaching": {
+    "title": "Teaching",
+    "lede": "Courses taught by Prof. Yang at Penn State since 2021.",
+    "courses": [
+      {
+        "code": "ESC 597",
+        "level": "Graduate",
+        "name": "Advanced Transmission Electron Microscopy",
+        "terms": [
+          "Spring 2026",
+          "Spring 2024",
+          "Spring 2023"
+        ]
+      },
+      {
+        "code": "EMCH 213",
+        "level": "Undergraduate",
+        "name": "Strength of Materials",
+        "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/emch/",
+        "terms": [
+          "Fall 2025",
+          "Fall 2024",
+          "Fall 2023",
+          "Fall 2022",
+          "Fall 2021"
+        ],
+        "description": [
+          "In this elementary course on the strength of materials, the response of some simple structural components is analyzed in a consistent manner using equilibrium equations, material law equations, and the geometry of deformation.",
+          "The components analyzed include rods subjected to axial loading, shafts loaded in torsion, slender beams in bending, thin-walled pressure vessels, slender columns susceptible to buckling, as well as some more complex structures and loads where stress transformations are used to determine principal stresses and the maximum shear stress.",
+          "The free body diagram is indispensable in each of these applications for relating the applied loads to the internal forces and moments and plotting internal force diagrams. Material behavior is restricted to the linear elastic range. A description of the geometry of deformation is necessary to determine internal forces and moments in statically indeterminate problems. The underlying mathematics are boundary value problems where governing differential equations are solved subject to known boundary conditions."
+        ]
+      },
+      {
+        "code": "ESC 597 / MATSE 597",
+        "level": "Graduate",
+        "name": "Introduction to Transmission Electron Microscopy",
+        "terms": [
+          "Spring 2022"
+        ],
+        "description": [
+          "Transmission electron microscopy, diffraction, and spectroscopy have been widely applied to characterize the structures and defects that are responsible for materials' properties. This course introduces the fundamentals of these techniques, emphasizing the interpretation of experimental data from these characterization experiments.",
+          "It also introduces recent techniques, including in-situ environmental TEM, four-dimensional scanning transmission electron microscopy (4D-STEM), and atomic-resolution electron tomography."
+        ]
+      }
+    ]
+  },
+  "film": {
+    "title": "From campus to atom",
+    "lede": "A 97-second title film: from the atoms, down through the air to State College, across campus to the Millennium Science Complex, into the microscope, and back to the atoms.",
+    "text": [
+      "Everything in it is drawn with three.js. The campus is built from OpenStreetMap data; Old Main, the HUB, Beaver Stadium and the Millennium Science Complex are modelled after photographs. The microscope, the push-to-pull tensile test and the 4D-STEM data are stylised illustrations of how we work, not measurements."
+    ],
+    "credits": "Music: “L'Appel des Combattants”, made with Suno. Map data © OpenStreetMap contributors. Coastlines: Natural Earth.",
+    "cover": "facilities/msc-corner.jpg",
+    "cover_alt": "The corner of the Millennium Science Complex at dusk, from the film",
+    "video": "video/em2-lab-film.mp4"
+  }
+}

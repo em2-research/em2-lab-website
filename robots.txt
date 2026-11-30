@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.em2-lab.com/sitemap.xml

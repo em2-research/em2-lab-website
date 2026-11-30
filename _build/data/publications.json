@@ -1,0 +1,865 @@
+[
+  {
+    "id": 65,
+    "title": "Anomalous bulk dealloying below the parting limit",
+    "url": "https://doi.org/10.48550/arXiv.2607.00246",
+    "authors": "Weiyue Zhou, Hooman Gholamzadeh, **Lei Ding**, Kevin Daub, Mehdi Mosayebi, Travis Casagrande, **Yingxin Zhu**, Miaomiao Jin, Mark R. Daymond, **Yang Yang**, Michael P. Short, and Suraj Y. Persaud",
+    "journal": "arXiv",
+    "citation": "2607.00246 (2026)",
+    "year": 2026,
+    "topics": [
+      "extreme"
+    ],
+    "status": "preprint"
+  },
+  {
+    "id": 64,
+    "title": "Thermally Tunable Fading Memory Enabled by Opto-Ionic-Electronic Coupling in AgInP₂S₆-Gated Two-Dimensional Field-Effect Transistors",
+    "url": "https://doi.org/10.1021/acsnano.5c21149",
+    "authors": "Dipanjan Sen, Anirban Chowdhury, Anshul Rasyotra, **Lei Ding**, Rui Gusmao, Subir Ghosh, Arpan Ghosh, Joan M. Redwing, Divya Somvanshi, **Yang Yang**, Zdenek Sofer, and Saptarshi Das",
+    "journal": "ACS Nano",
+    "citation": "(2026)",
+    "year": 2026,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "pubs/Sen26ChowdhuryACSnano.jpg"
+  },
+  {
+    "id": 63,
+    "title": "Epitaxially Integrated Electro-Optic KNbO₃ Thin Films on Silicon",
+    "url": "https://doi.org/10.1002/adma.75067",
+    "authors": "Sankalpa Hazra, Tobias Schwaigert, **Yingxin Zhu**, Aiden Ross, Muhammad Aminul Haque Chowdhury, Shun-Li Shang, Sameer Singh, **Zhiyu Zhang**, Zhe Wang, Brynn Brower, Saugata Sarker, Suchismita Sarker, Zi-Kui Liu, Rama K. Vasudevan, Long-Qing Chen, **Yang Yang**, Darrell G. Schlom, and Venkatraman Gopalan",
+    "journal": "Advanced Materials",
+    "citation": "e75067 (2026)",
+    "year": 2026,
+    "topics": [
+      "quantum"
+    ],
+    "image": "pubs/Hazra26SchwaigertAM.jpg"
+  },
+  {
+    "id": 62,
+    "title": "Impact of chemical short-range order on planar-fault and dislocation properties in NiCoV alloys",
+    "url": "https://doi.org/10.1103/tdl3-pqfj",
+    "authors": "Dalia M. Sayed Ahmed, **Yongwen Sun**, **Yang Yang**, and Miaomiao Jin",
+    "journal": "Physical Review B",
+    "citation": "114, 204104 (2026)",
+    "year": 2026,
+    "topics": [
+      "ordering"
+    ],
+    "cite_as": "Sayed Ahmed et al.",
+    "image": "pubs/Ahmed26SunPRB.jpg"
+  },
+  {
+    "id": 61,
+    "title": "Effect of Substrate Miscut on the Epitaxial Growth of MoS₂ on Sapphire",
+    "url": "https://doi.org/10.1021/acsami.6c13549",
+    "authors": "Chen Chen, Meghan E. Leger, Nicholas Trainor, Rohini Sanikop, Aayush Kumar, Gianny Ramos Ocasio, **Yongwen Sun**, **Zhiyu Zhang**, **Yingxin Zhu**, Najam U. Sakib, Muhtasim Ul Karim Sadaf, Andrew R. Graves, Daria D. Blach, Archana Raja, **Yang Yang**, Saptarshi Das, and Joan M. Redwing",
+    "journal": "ACS Applied Materials & Interfaces",
+    "citation": "(2026)",
+    "year": 2026,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "pubs/Chen26LegerACSAMI.jpg"
+  },
+  {
+    "id": 60,
+    "title": "Chemical short-range order regulates hydrogen energetics and hydrogen-dislocation interactions in CoNiV",
+    "url": "https://doi.org/10.1038/s41524-026-02274-9",
+    "authors": "Beihan Chen, Dalia M. Sayed Ahmed, **Yang Yang**, and Miaomiao Jin",
+    "journal": "npj Computational Materials",
+    "citation": "(2026)",
+    "year": 2026,
+    "topics": [
+      "ordering",
+      "extreme"
+    ],
+    "image": "pubs/Chen26AhmedNPJCM.jpg"
+  },
+  {
+    "id": 59,
+    "title": "Mapping the Microhardness of Al Matrix in U-7Mo/Al Dispersion Fuels at Medium and High Burn-up by in situ Nanoindentation",
+    "url": "https://doi.org/10.1016/j.matdes.2026.116264",
+    "authors": "Fei Teng, Daniele Salvato, Tanner J. Mauseth, Cameron B. Howard, Ann Leenaers, **Yingxin Zhu**, **Yang Yang**, Adam B. Robinson, Jeffrey J. Giglio, and James I. Cole",
+    "journal": "Materials & Design",
+    "citation": "266, 116264 (2026)",
+    "year": 2026,
+    "topics": [
+      "extreme"
+    ],
+    "image": "pubs/Teng26SalvatoMaterialsDesign.jpg"
+  },
+  {
+    "id": 58,
+    "title": "Monolithic three-dimensional integration of heterogeneous electronics for self-powered sensing and processing",
+    "url": "https://doi.org/10.1038/s41928-026-01624-1",
+    "authors": "Subir Ghosh, Pranavram Venkatram, Harikrishan Ravichandran, Rishikesh T. Nair, **Yongwen Sun**, **Lei Ding**, Chen Chen, Joan M. Redwing, **Yang Yang**, and Saptarshi Das",
+    "journal": "Nature Electronics",
+    "citation": "9, 775–787 (2026)",
+    "year": 2026,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "pubs/Ghosh26VenkatramNatureElectronics.jpg"
+  },
+  {
+    "id": 57,
+    "title": "Kinetic interplay between chemical short-range order and grain boundaries in NiCoCr alloys under irradiation",
+    "url": "https://doi.org/10.1080/21663831.2026.2644262",
+    "authors": "**Hyeonwoo Kim**, Ho Lee, Kanghyeon Kim, Yue Fan, Sangtae Kim, Miaomiao Jin, and **Yang Yang**",
+    "journal": "Materials Research Letters",
+    "citation": "14, 1–10 (2026)",
+    "year": 2026,
+    "topics": [
+      "ordering",
+      "extreme"
+    ],
+    "image": "pubs/Kim26LeeMRL.jpg"
+  },
+  {
+    "id": 56,
+    "title": "Ultrasensitive Soft Vibration Sensors based on Atomically Thin Metal Dichalcogenide Ribbon Networks",
+    "url": "https://www.science.org/doi/epdf/10.1126/sciadv.aeb6733",
+    "authors": "Chengyi Xu, Xufan Li, Lukas Felix Michalek, Jaeho Park, Eunyoung Kim, **Zhiyu Zhang**, Raymond R. Unocic, Eric Tianjiao Zhao, Wei-Chun Hsu, Baiyu Shi, Shuang Wu, **Yang Yang**, Avetik R. Harutyunyan, and Zhenan Bao",
+    "journal": "Science Advances",
+    "citation": "12, eaeb6733 (2026)",
+    "year": 2026,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "pubs/Xu26LiSciAdv.jpg"
+  },
+  {
+    "id": 55,
+    "title": "Two-dimensional crystalline hard masks for high-aspect-ratio nanofabrication",
+    "url": "https://doi.org/10.1038/s41563-026-02524-7",
+    "authors": "Pranavram Venkatram, Ziheng Chen, Krishnendu Mukhopadhyay, Bob Hengstebeck, **Lei Ding**, Vlastimil Mazanek, **Yang Yang**, Zdenek Sofer, and Saptarshi Das",
+    "journal": "Nature Materials",
+    "citation": "25, 737–746 (2026)",
+    "year": 2026,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "Pranavram2026NM.jpg",
+    "cover": "natmat-2026-05"
+  },
+  {
+    "id": 54,
+    "title": "High Entropy Wide-Bandgap Borates with Broadband Luminescence and Large Nonlinear Optical Properties",
+    "url": "https://doi.org/10.1002/adfm.202525925",
+    "authors": "Saugata Sarker, Yu Wang, **Yongwen Sun**, Caeli Benyacko, Saeed S. I. Almishal, Tao Zhou, **Zhiyu Zhang**, Jadupati Nagi, Himirkanti Sarkar, Jeffrey Shallenberger, Hemant Yennawar, **Yang Yang**, Jon-Paul Maria, Zhiqiang Mao, and Venkatraman Gopalan",
+    "journal": "Advanced Functional Materials",
+    "citation": "e25925 (2026)",
+    "year": 2026,
+    "topics": [
+      "quantum",
+      "ordering"
+    ],
+    "image": "Saugata2026.jpg"
+  },
+  {
+    "id": 53,
+    "title": "High-performance molybdenum disulfide transistors with channel and contact lengths below 35 nm",
+    "url": "https://doi.org/10.1038/s41928-025-01499-8",
+    "authors": "Najam U. Sakib, Chen Chen, **Lei Ding**, **Yang Yang**, Joan M. Redwing, and Saptarshi Das",
+    "journal": "Nature Electronics",
+    "citation": "8, 1201–1210 (2025)",
+    "year": 2025,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "pubs/Sakib25ChenNatureElectronics.jpg"
+  },
+  {
+    "id": 52,
+    "title": "3D Integration of Functionally Diverse 2D Materials for Optoelectronic Reservoir Computing",
+    "url": "https://doi.org/10.1038/s41467-025-65109-z",
+    "authors": "Anirban Chowdhury, Anshul Rasyotra, Harikrishnan Ravichandran, Denesh Kumar Manoharan, **Yongwen Sun**, Chen Chen, Joan M. Redwing, **Yang Yang**, and Saptarshi Das",
+    "journal": "Nature Communications",
+    "citation": "65109 (2025)",
+    "year": 2025,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "pubs/Chowdhury25RasyotraNC.jpg"
+  },
+  {
+    "id": 51,
+    "title": "Colossal Cryogenic Electro-Optic Response Through Metastability in Strained BaTiO₃ Thin Films",
+    "url": "https://doi.org/10.1002/adma.202507564",
+    "authors": "Albert Suceava, Sankalpa Hazra, Aiden Ross, Ian Reed Philippi, Dylan Sotir, Brynn Brower, **Lei Ding**, **Yingxin Zhu**, **Zhiyu Zhang**, Himirkanti Sarkar, Saugata Sarker, **Yang Yang**, Suchismita Sarker, Vladimir A. Stoica, Darrell G. Schlom, Long-Qing Chen, and Venkatraman Gopalan",
+    "journal": "Advanced Materials",
+    "citation": "e07564 (2025)",
+    "year": 2025,
+    "topics": [
+      "quantum"
+    ],
+    "image": "pubs/Suceava25HazraAdvMat.jpg"
+  },
+  {
+    "id": 50,
+    "title": "From edible mushrooms to sustainable materials: Sound absorption of mycelium-based composites cultivated on spent mushroom substrates",
+    "url": "https://doi.org/10.1016/j.apacoust.2025.111000",
+    "authors": "Jee Woo Kim, Chiara Dognini, Aisa Shams, John Pecchia, **Yingxin Zhu**, **Yang Yang**, Yun Jing, Benay Gürsoy",
+    "journal": "Applied Acoustics",
+    "citation": "241, 111000 (2026)",
+    "year": 2025,
+    "topics": [
+      "sustain"
+    ],
+    "image": "Yun2025.jpg"
+  },
+  {
+    "id": 49,
+    "title": "Synergistic Effects of Molten Salt Corrosion and Proton Irradiation on Grain Boundary Strength in Ni-20Cr",
+    "url": "https://doi.org/10.1016/j.matdes.2025.114452",
+    "authors": "Fei Teng, Weiyue Zhou, **Yingxin Zhu**, Yachun Wang, Xiang Liu, Daniel Murray, **Yang Yang**, Michael P. Short, Lingfeng He",
+    "journal": "Materials & Design",
+    "citation": "258, 114452 (2025)",
+    "year": 2025,
+    "topics": [
+      "extreme"
+    ],
+    "image": "Teng25.jpg"
+  },
+  {
+    "id": 48,
+    "title": "A complementary two-dimensional material-based one instruction set computer",
+    "url": "https://doi.org/10.1038/s41586-025-08963-7",
+    "authors": "Subir Ghosh, Yikai Zheng, Musaib Rafiq, Harikrishnan Ravichandran, **Yongwen Sun**, Chen Chen, Mrinmoy Goswami, Najam U. Sakib, Muhtasim Ul Karim Sadaf, Andrew L. Pannone, Samriddha Ray, Joan M. Redwing, **Yang Yang**, Shubham Sahay, Saptarshi Das",
+    "journal": "Nature",
+    "citation": "642, 327–335 (2025)",
+    "year": 2025,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "pubs/Ghosh25ZhengNature.jpg"
+  },
+  {
+    "id": 47,
+    "title": "Enabling static random-access memory cell scaling with monolithic 3D integration of 2D field-effect transistors",
+    "url": "https://doi.org/10.1038/s41467-025-59993-8",
+    "authors": "Muhtasim Ul Karim Sadaf, Ziheng Chen, Shiva Subbulakshmi Radhakrishnan, **Yongwen Sun**, **Lei Ding**, Andrew R. Graves, **Yang Yang**, Joan M. Redwing, Saptarshi Das",
+    "journal": "Nature Communications",
+    "citation": "16, 4879 (2025)",
+    "year": 2025,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "pubs/Sadaf25ChenNC.jpg"
+  },
+  {
+    "id": 46,
+    "title": "In situ nanometer–resolution strain and orientation mapping for gas–solid reactions via precession–assisted four–dimensional scanning transmission electron microscopy",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1748013225001562",
+    "authors": "**Yongwen Sun**, **Ying Han**, Dan Zhou, Athanassios S. Galanis, Alejandro Gomez–Perez, Ke Wang, Stavros Nicolopoulos, Hugo Perez Garza, **Yang Yang**",
+    "journal": "Nano Today",
+    "citation": "64, 102784 (2025)",
+    "year": 2025,
+    "topics": [
+      "methods",
+      "extreme"
+    ],
+    "image": "NanoToday25.jpg"
+  },
+  {
+    "id": 45,
+    "title": "Nanosheets Derived from Titanium Diboride as Gate Insulators for Atomically Thin Transistors",
+    "url": "https://doi.org/10.1021/acsnano.4c18634",
+    "authors": "Anshul Rasyotra, Mayukh Das, Dipanjan Sen, **Zhiyu Zhang**, Andrew Pannone, Chen Chen, Joan M. Redwing, **Yang Yang**, Kabeer Jasuja, and Saptarshi Das",
+    "journal": "ACS Nano",
+    "citation": "19 (21), 19646–19658 (2025)",
+    "year": 2025,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "pubs/Rasyotra25DasACSNano.jpg"
+  },
+  {
+    "id": 44,
+    "title": "Electric field–confined synthesis of single atomic TiOxCy electrocatalytic membranes",
+    "url": "https://doi.org/10.1126/sciadv.ads7154",
+    "authors": "Yifan Gao, Shuai Liang, Chengxu Jiang, Mengyao Gu, Quanbiao Zhang, Ali Abdelhafiz, Zhen Zhang, **Ying Han**, **Yang Yang**, Xiaoyuan Zhang, Peng Liang, Ju Li, Xia Huang",
+    "journal": "Science Advances",
+    "citation": "11, eads7154 (2025)",
+    "year": 2025,
+    "topics": [
+      "energy",
+      "sustain"
+    ],
+    "image": "Gao25SA.jpg"
+  },
+  {
+    "id": 43,
+    "title": "Anomalous thermal transport in Eshelby twisted van der Waals nanowires",
+    "url": "https://www.nature.com/articles/s41563-024-02108-3",
+    "authors": "Yin Liu, Lei Jin, Tribhuwan Pandey, Haoye Sun, Yuzi Liu, Xun Li, Alejandro Rodriguez, Yueyin Wang, Tao Zhou, Rui Chen, **Yongwen Sun**, **Yang Yang**, Daryl C. Chrzan, Lucas Lindsay, Junqiao Wu, Jie Yao",
+    "journal": "Nature Materials",
+    "citation": "24, 728–734 (2025)",
+    "year": 2025,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "Liu25NM.jpg"
+  },
+  {
+    "id": 42,
+    "title": "Multifunctional 2D FETs exploiting incipient ferroelectricity in freestanding SrTiO₃ nanomembranes at sub-ambient temperatures",
+    "url": "https://doi.org/10.1038/s41467-024-54231-z",
+    "authors": "Dipanjan Sen, Harikrishnan Ravichandran, Mayukh Das, Pranavam Venkataram, Sooho Choo, Shivashesh Varshney, **Zhiyu Zhang**, **Yongwen Sun**, Jay Shah, Shiva Subbulaksmi Radhakrishnan, Akash Saha, Sankalpa Hazra, Chen Chen, Joan M. Redwing, K. Andre Mkhoyan, Venkatraman Gopalan, **Yang Yang**, Bharat Jalan, Saptarshi Das",
+    "journal": "Nature Communications",
+    "citation": "15, 10739 (2024)",
+    "year": 2024,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "pubs/Sen24RavichandranNC.jpg"
+  },
+  {
+    "id": 41,
+    "title": "Width-dependent continuous growth of atomically thin quantum nanoribbons from nanoalloy seeds in chalcogen vapor",
+    "url": "https://doi.org/10.1038/s41467-024-54413-9",
+    "authors": "Xufan Li, Samuel Wyss, Emanuil Yanev, Qing-Jie Li, Shuang Wu, **Yongwen Sun**, Raymond R. Unocic, Joseph Stage, Matthew Strasbourg, Lucas M. Sassi, **Yingxin Zhu**, Ju Li, **Yang Yang**, James Hone, Nicholas Borys, P. James Schuck, Avetik R. Harutyunyan",
+    "journal": "Nature Communications",
+    "citation": "15, 10080 (2024)",
+    "year": 2024,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "Li24NC.jpg"
+  },
+  {
+    "id": 40,
+    "title": "High-performance p-type field-effect transistors using substitutional doping and thickness control of two-dimensional materials",
+    "url": "https://www.nature.com/articles/s41928-024-01265-2",
+    "authors": "Mayukh Das, Dipanjan Sen, Najam U Sakib, Harikrishnan Ravichandran, **Yongwen Sun**, **Zhiyu Zhang**, Subir Ghosh, Pranavram Venkatram, Shiva Subbulakshmi Radhakrishnan, Alexander Sredenschek, Zhuohang Yu, Kalyan Jyoti Sarkar, Muhtasim Ul Karim Sadaf, Kalaiarasan Meganathan, Andrew Pannone, **Ying Han**, David Emanuel Sanchez, Divya Somvanshi, Zdenek Sofer, Mauricio Terrones, **Yang Yang**, Saptarshi Das",
+    "journal": "Nature Electronics",
+    "citation": "8, 24–35 (2024)",
+    "year": 2024,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "DasNatureElectronics24-2.jpg"
+  },
+  {
+    "id": 39,
+    "title": "Monolithic and heterogeneous three-dimensional integration of two-dimensional materials with high-density vias",
+    "url": "https://www.nature.com/articles/s41928-024-01251-8",
+    "authors": "Subir Ghosh, Yikai Zheng, **Zhiyu Zhang**, **Yongwen Sun**, Thomas F. Schranghamer, Najam U Sakib, Aaryan Oberoi, Chen Chen, Joan M. Redwing, **Yang Yang**, and Saptarshi Das",
+    "journal": "Nature Electronics",
+    "citation": "7, 892–903 (2024)",
+    "year": 2024,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "Nature_electronics_2024_1.jpg",
+    "cover": "natelectron-2024-10"
+  },
+  {
+    "id": 38,
+    "title": "Integrated polyanion-rocksalt cathodes with excess lithium and stabilized cycling",
+    "url": "https://www.nature.com/articles/s41560-024-01615-6",
+    "authors": "Yimeng Huang, Yanhao Dong, **Yang Yang**, Tongchao Liu, Moonsu Yoon, Sipei Li, Baoming Wang, Ethan Yupeng Zheng, Jinhyuk Lee, **Yongwen Sun**, **Ying Han**, Jim Ciston, Colin Ophus, Chengyu Song, Aubrey Penn, Yaqi Liao, Haijin Ji, Ting Shi, Mengyi Liao, Zexiao Cheng, Jingwei Xiang, Yu Peng, Lu Ma, Xianghui Xiao, Wang Hay Kan, Huaican Chen, Wen Yin, Lingling Guo, Wei-Ren Liu, Rasu Muruganantham, Chun-Chuen Yang, Yuntong Zhu, Qingjie Li, Ju Li",
+    "journal": "Nature Energy",
+    "citation": "9, 1497–1505 (2024)",
+    "year": 2024,
+    "topics": [
+      "energy"
+    ],
+    "image": "pubs/Huang24DongNatEnergy.jpg",
+    "cover": "natenergy-2024-12"
+  },
+  {
+    "id": 37,
+    "title": "Ubiquitous short-range order in multi-principal element alloys",
+    "url": "https://www.nature.com/articles/s41467-024-49606-1",
+    "authors": "**Ying Han**, Hangman Chen, **Yongwen Sun**, Jian Liu, Shaolou Wei, Bijun Xie, **Zhiyu Zhang**, **Yingxin Zhu**, Meng Li, Judith Yang, Wen Chen, Penghui Cao, **Yang Yang**",
+    "journal": "Nature Communications",
+    "citation": "15, 6486 (2024)",
+    "year": 2024,
+    "topics": [
+      "ordering"
+    ],
+    "image": "Han24NC.jpg"
+  },
+  {
+    "id": 36,
+    "title": "Monolithic three-dimensional integration of complementary two-dimensional field effect transistors",
+    "url": "https://doi.org/10.1038/s41565-024-01705-2",
+    "authors": "Rahul Pendurthi, Najam U Sakib, Muhtasim Ul Karim Sadaf, **Zhiyu Zhang**, **Yongwen Sun**, Chen Chen, Darsith Jayachandran, Aaryan Oberoi, Subir Ghosh, Shalini Kumari, Sergei P. Stepanoff, Divya Somvanshi, **Yang Yang**, Joan Redwing, Douglas Wolfe, and Saptarshi Das",
+    "journal": "Nature Nanotechnology",
+    "citation": "19, 970–977 (2024)",
+    "year": 2024,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "pubs/Pendurthi24Sakib_NatNano.jpg"
+  },
+  {
+    "id": 35,
+    "title": "Direct extraction of lithium from ores by electrochemical leaching",
+    "url": "https://doi.org/10.1038/s41467-024-48867-0",
+    "authors": "Hanrui Zhang, **Ying Han**, Jianwei Lai, Joseph Wolf, Zhen Lei, **Yang Yang** and Feifei Shi",
+    "journal": "Nature Communications",
+    "citation": "15, 5066 (2024)",
+    "year": 2024,
+    "topics": [
+      "energy",
+      "sustain"
+    ],
+    "image": "Zhang24HanNC.jpg"
+  },
+  {
+    "id": 34,
+    "title": "Rejuvenation as the origin of planar defects in the CrCoNi medium entropy alloy",
+    "url": "https://doi.org/10.1038/s41467-024-45696-z",
+    "authors": "**Yang Yang**, Sheng Yin, Qin Yu, **Yingxin Zhu**, Jun Ding, Ruopeng Zhang, Colin Ophus, Mark Asta, Robert Ritchie, Andrew Minor",
+    "journal": "Nature Communications",
+    "citation": "15, 1402 (2024)",
+    "year": 2024,
+    "topics": [
+      "ordering",
+      "methods"
+    ],
+    "image": "NC_24_rejuvenation.jpg"
+  },
+  {
+    "id": 33,
+    "title": "Three-dimensional integration of two-dimensional field-effect transistors",
+    "url": "https://www.nature.com/articles/s41586-023-06860-5",
+    "authors": "Darsith Jayachandran, Rahul Pendurthi, Muhtasim Ul Karim Sadaf, Najam U Sakib, Andrew Pannone, Chen Chen, **Ying Han**, Nicholas Trainor, Shalini Kumari, Thomas Mc Knight, Joan Redwing, **Yang Yang**, Saptarshi Das",
+    "journal": "Nature",
+    "citation": "625, 276–281 (2024)",
+    "year": 2024,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "Nat_3d_integration.jpg"
+  },
+  {
+    "id": 32,
+    "title": "Ion Implantation-Induced Plastic Phenomena in Metallic Alloys",
+    "url": "https://link.springer.com/article/10.1007/s11837-024-06418-4",
+    "authors": "Patrick H. Warren, Caleb D. Clement, **Yongwen Sun**, Jim Ciston, Colin Ophus, **Yang Yang**, Janelle P. Wharrys",
+    "journal": "JOM",
+    "citation": "76, 2858–2869 (2024)",
+    "year": 2024,
+    "topics": [
+      "extreme"
+    ],
+    "image": "pubs/Warren24ClementJOM.jpg"
+  },
+  {
+    "id": 31,
+    "title": "Effect of Growth Temperature on the Microstructure and Properties of Epitaxial MoS₂ Monolayers Grown by Metalorganic Chemical Vapor Deposition",
+    "url": "https://doi.org/10.1116/6.0003296",
+    "authors": "Chen Chen, Nicholas Trainor, Shalini Kumari, Henrik Myja, Tilmar Kümmell, **Zhiyu Zhang**, Yuxi Zhang, Anuj Bisht, Muhtasim Ul Karim Sadaf, Najam U Sakib, **Ying Han**, Thomas McKnight, Andrew Graves, Meghan Leger, Nicholas Redwing, Myeongok Kim, Dorota Kowalczyk, Gerd Bacher, Nasim Alem, **Yang Yang**, Saptarshi Das, and Joan M. Redwing",
+    "journal": "Journal of Vacuum Science & Technology A",
+    "citation": "42, 022201 (2024)",
+    "year": 2024,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "pubs/Chen24TrainorJVSTA.jpg"
+  },
+  {
+    "id": 30,
+    "title": "Direct Laser Synthesis and Patterning of High Entropy Oxides from Liquid Precursors",
+    "url": "https://iopscience.iop.org/article/10.1088/2053-1591/ad068a",
+    "authors": "Alexander C. Castonguay, Nabila Nabi Nova, Lauren M. Dueñas, Shannon McGee, **Muhammad Jahangir Khan Lodhi**, **Yang Yang**, Lauren Zarzar",
+    "journal": "Materials Research Express",
+    "citation": "10, 115003 (2023)",
+    "year": 2023,
+    "topics": [
+      "ordering"
+    ],
+    "image": "pubs/Castonguay23Nova_Mater_Res_Express.jpg"
+  },
+  {
+    "id": 29,
+    "title": "Towards high-performance p-type two-dimensional field effect transistors: contact engineering, scaling, and doping",
+    "url": "https://pubs.acs.org/doi/abs/10.1021/acsnano.3c03060",
+    "authors": "Aaryan Oberoi, **Ying Han**, Sergei P. Stepanoff, Andrew Pannone, **Yongwen Sun**, Yu-Chuan Lin, Chen Chen, Jeffrey R. Shallenberger, Da Zhou, Mauricio Terrones, Joan M Redwing, Joshua A. Robinson, Douglas E Wolfe, **Yang Yang**, Saptarshi Das",
+    "journal": "ACS Nano",
+    "citation": "17 (20), 19709–19723 (2023)",
+    "year": 2023,
+    "topics": [
+      "lowdim"
+    ],
+    "image": "ACSnano23.jpg"
+  },
+  {
+    "id": 28,
+    "title": "One Dimensional Wormhole Corrosion in Metals",
+    "url": "https://www.nature.com/articles/s41467-023-36588-9",
+    "authors": "**Yang Yang**†, Weiyue Zhou†, Sheng Yin, Sarah Y. Wang, Qin Yu, Matthew J. Olszta, Ya-Qian Zhang, Steven E. Zeltmann, Mingda Li, Miaomiao Jin, Daniel K. Schreiber, Jim Ciston, M. C. Scott, John R. Scully, Robert O. Ritchie, Mark Asta, Ju Li, Michael P. Short, Andrew M. Minor",
+    "journal": "Nature Communications",
+    "citation": "14, 988 (2023)",
+    "year": 2023,
+    "topics": [
+      "extreme",
+      "methods"
+    ],
+    "image": "Yang23NC.jpg"
+  },
+  {
+    "id": 27,
+    "title": "Stress Sensitivity Origin of Extended Defects Production Under Coupled Irradiation and Mechanical Loading",
+    "url": "https://doi.org/10.1016/j.actamat.2023.118758",
+    "authors": "Miao He, **Yang Yang**, Fei Gao, and Yue Fan",
+    "journal": "Acta Materialia",
+    "citation": "248, 118758 (2023)",
+    "year": 2023,
+    "topics": [
+      "extreme"
+    ],
+    "image": "He23AM.jpg"
+  },
+  {
+    "id": 26,
+    "title": "Ion-beam radiation-induced Eshelby transformations: The mean and variance in hydrostatic and shear residual stresses",
+    "url": "https://doi.org/10.1016/j.eml.2023.101970",
+    "authors": "Yongchao Chen, Qing-Jie Li, Alexander D. O’Brien, **Yang Yang**, Qi He, David A. Bloore, Joost J. Vlassak, Ju Li",
+    "journal": "Extreme Mechanics Letters",
+    "citation": "59, 101970 (2023)",
+    "year": 2023,
+    "topics": [
+      "extreme"
+    ],
+    "image": "Chen23EML.jpeg"
+  },
+  {
+    "id": 25,
+    "title": "Pre-zeolite framework super-MIEC anodes for high-rate lithium-ion batteries",
+    "url": "https://pubs.rsc.org/en/content/articlelanding/2023/ee/d2ee02918a",
+    "authors": "Shitong Wang†, Lijiang Zhao†, Yanhao Dong, He Zhu, **Yang Yang**, Haowei Xu, Baoming Wang, Yakun Yuan, Yang Ren, Xiaojing Huang, Wei Quan, Yutong Li, Yimeng Huang, Charles M. Settens, Qi He, **Yongwen Sun**, Hua Wang, Zunqiu Xiao, Wenjun Liu, Xianghui Xiao, Riqiang Fu, Qiang Li, Yong S. Chu, Zhongtai Zhang, Qi Liu, Andrew M. Minor, Junying Zhang, Zilong Tang and Ju Li†",
+    "journal": "Energy & Environmental Science",
+    "citation": "16, 241–251 (2022)",
+    "year": 2022,
+    "topics": [
+      "energy"
+    ],
+    "image": "EES_2022.jpg"
+  },
+  {
+    "id": 24,
+    "title": "Compressive vs. tensile yield and fracture toughness behavior of a body-centered cubic refractory high-entropy superalloy Al0.5Nb1.25Ta1.25TiZr at temperatures from ambient to 1200°C",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1359645422009958",
+    "authors": "Punit Kumar†, Sang Jun Kim†, Qin Yu†, Jon Ell, Mingwei Zhang, **Yang Yang**, Ji Young Kim, Hyung-Ki Park, Andrew M. Minor, Eun Soo Park, Robert O. Ritchie",
+    "journal": "Acta Materialia",
+    "citation": "245, 118620 (2022)",
+    "year": 2022,
+    "topics": [
+      "ordering",
+      "extreme"
+    ],
+    "image": "pubs/Kumar22KimAM.jpg"
+  },
+  {
+    "id": 23,
+    "title": "Evaluating the effects of pillar shape and gallium ion beam damage on the mechanical properties of single crystal aluminum nanopillars",
+    "url": "https://link.springer.com/article/10.1557%2Fs43578-021-00125-5",
+    "authors": "**Yang Yang**†, Sarah Y. Wang†, Bin Xiang, Sheng Yin, Thomas C. Pekin, Xiaoqing Li, Ruopeng Zhang, Kayla Yano, David Hwang, Mark Asta, Costas Grigoropoulos, Frances I. Allen, and Andrew M. Minor",
+    "journal": "Journal of Materials Research",
+    "citation": "36, 2515–2528 (2021)",
+    "year": 2021,
+    "topics": [
+      "extreme",
+      "methods"
+    ],
+    "image": "pubs/Yang21WangJMR.jpg"
+  },
+  {
+    "id": 22,
+    "title": "Effects of Recoil Spectra and Electronic Energy Dissipation on Defect Survival in 3C-SiC",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S2589152921000260",
+    "authors": "Lauren Nuckols, Miguel L. Crespillo, **Yang Yang**, Ju Li, Eva Zarkadoula, Yanwen Zhang and William J. Weber",
+    "journal": "Materialia",
+    "citation": "15, 101023 (2021)",
+    "year": 2021,
+    "topics": [
+      "extreme"
+    ],
+    "image": "pubs/Nuckols21CrespilloMaterialia.jpg"
+  },
+  {
+    "id": 21,
+    "title": "Achieving large uniform tensile elasticity in microfabricated diamond",
+    "url": "https://science.sciencemag.org/content/371/6524/76/tab-pdf",
+    "authors": "Chaoqun Dang†, Jyh-Pin Chou†, Bing Dai†, Chang-Ti Chou†, **Yang Yang**, Rong Fan, Weitong Lin, Fanling Meng, Alice Hu, Jiaqi Zhu, Jiecai Han, Andrew M. Minor, Ju Li, Yang Lu",
+    "journal": "Science",
+    "citation": "371, 76–78 (2021)",
+    "year": 2021,
+    "topics": [
+      "extreme"
+    ],
+    "image": "pubs/Dang20ChouScience.jpg"
+  },
+  {
+    "id": 20,
+    "title": "Sample spinning to mitigate polarization artifact and interstitial-vacancy imbalance in ion-beam irradiation",
+    "url": "https://www.nature.com/articles/s41524-020-00438-9#Sec12",
+    "authors": "Cui-Lan Ren, **Yang Yang**, Yong-Gang Li, Ping Huai, Zhi-Yuan Zhu & Ju Li",
+    "journal": "npj Computational Materials",
+    "citation": "6, 189 (2020)",
+    "year": 2020,
+    "topics": [
+      "methods",
+      "extreme"
+    ],
+    "image": "pubs/Ren20YangNPJCM.jpg"
+  },
+  {
+    "id": 19,
+    "title": "Carbon nanotube (CNT) metal composites exhibit greatly reduced radiation damage",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S1359645420309009",
+    "authors": "Penghui Cao†, Kang Pyo So†, **Yang Yang**, Jong Gil Park, Mingda Li, Long Yan, Jing Hu, Mark Kirk, Meimei Li, Young Hee Lee, Michael P. Short, Ju Li",
+    "journal": "Acta Materialia",
+    "citation": "203, 116483 (2020)",
+    "year": 2020,
+    "topics": [
+      "extreme"
+    ],
+    "image": "pubs/Cao21SoAM.jpg"
+  },
+  {
+    "id": 18,
+    "title": "Effects of Cryogenic Temperature and Grain Size on Fatigue-Crack Propagation in the Medium-Entropy CrCoNi Alloy",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S1359645420307151",
+    "authors": "Julian Rackwitz†, Qin Yu†, **Yang Yang**, Guillaume Laplanche, Easo P George, Andrew M Minor, Robert O Ritchie",
+    "journal": "Acta Materialia",
+    "citation": "200, 351–365 (2020)",
+    "year": 2020,
+    "topics": [
+      "ordering"
+    ],
+    "image": "pubs/Rackwitz20RotchieAM.jpg"
+  },
+  {
+    "id": 17,
+    "title": "Atomic-scale phase separation induced clustering of solute atoms",
+    "url": "https://www.nature.com/articles/s41467-020-17826-w",
+    "authors": "Lianfeng Zou†, Penghui Cao†, Yinkai Lei†, Dmitri Zakharov, Xianhu Sun, Stephen D. House, Langli Luo, Jonathan Li, **Yang Yang**, Qiyue Yin, Xiaobo Chen, Chaoran Li, Hailang Qin, Eric A. Stach, Judith C. Yang, Guofeng Wang & Guangwen Zhou",
+    "journal": "Nature Communications",
+    "citation": "11, 3934 (2020)",
+    "year": 2020,
+    "topics": [
+      "ordering"
+    ],
+    "image": "pubs/Zou20CaoNC.jpg"
+  },
+  {
+    "id": 16,
+    "title": "Proton irradiation-decelerated intergranular corrosion of Ni-Cr alloys in molten salt",
+    "url": "https://www.nature.com/articles/s41467-020-17244-y.pdf",
+    "authors": "Weiyue Zhou, **Yang Yang**, Guiqiu Zheng, Kevin B. Woller, Peter W. Stahle, Andrew M. Minor & Michael P. Short",
+    "journal": "Nature Communications",
+    "citation": "11, 3430 (2020)",
+    "year": 2020,
+    "topics": [
+      "extreme"
+    ],
+    "image": "pubs/Zhou20YangNC.jpg"
+  },
+  {
+    "id": 15,
+    "title": "Hierarchical {332}<113> twinning in a metastable beta Ti-alloy showing tolerance to strain localization",
+    "url": "http://li.mit.edu/Archive/Papers/20/Zhang20FuMRL.pdf",
+    "authors": "Jinyong Zhang, Yangyang Fu, Yijin Wu, Bingnan Qian, Zheng Chen, Akihisa Inoue, Yuan Wu, **Yang Yang**, Fan Sun, Ju Li and Frederic Prima",
+    "journal": "Materials Research Letters",
+    "citation": "8 (7), 247–253 (2020)",
+    "year": 2020,
+    "topics": [
+      "extreme"
+    ],
+    "image": "pubs/Zhang2020MRL.jpg",
+    "note": "Editor's Choice, Materials Research Letters, May 2020"
+  },
+  {
+    "id": 14,
+    "title": "How Far Away Are Lithium-Sulfur Batteries From Commercialization?",
+    "url": "https://www.frontiersin.org/articles/10.3389/fenrg.2019.00123/full",
+    "authors": "Kunlei Zhu†, Chao Wang†, Zixiang Chi, Fei Ke, **Yang Yang**, Anbang Wang, Weikun Wang and Lixiao Miao",
+    "journal": "Frontiers in Energy Research",
+    "citation": "7, 123 (2019)",
+    "year": 2019,
+    "topics": [
+      "energy"
+    ],
+    "image": "pubs/Zhu19WangFER.jpg"
+  },
+  {
+    "id": 13,
+    "title": "Gradient Li-rich oxide cathode particles immunized against oxygen release by a molten salt treatment",
+    "url": "http://li.mit.edu/Archive/Papers/19/Zhu19YuNE.pdf",
+    "authors": "Zhi Zhu, Daiwei Yu, **Yang Yang**, Cong Su, Yimeng Huang, Yanhao Dong, Iradwikanari Waluyo, Baoming Wang, Adrian Hunt, Xiahui Yao, Jinhyuk Lee, Weijiang Xue and Ju Li",
+    "journal": "Nature Energy",
+    "citation": "4, 1049–1058 (2019)",
+    "year": 2019,
+    "topics": [
+      "energy"
+    ],
+    "image": "pubs/Zhu19YuNE.jpg"
+  },
+  {
+    "id": 12,
+    "title": "Focused-Helium-Ion-Beam Blow Forming of Nanostructures: Radiation Damage and Nanofabrication",
+    "url": "https://iopscience.iop.org/article/10.1088/1361-6528/ab4a65",
+    "authors": "Chung-Soo Kim, Richard G Hobbs, Akshay Agarwal, **Yang Yang**, Vitor R Manfrinato, Michael P Short, Ju Li and Karl K Berggren",
+    "journal": "Nanotechnology",
+    "citation": "31, 045302 (2020)",
+    "year": 2020,
+    "topics": [
+      "extreme"
+    ],
+    "image": "pubs/Kim20HobbsNanotechnology.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Strong and ductile beta Ti–18Zr–13Mo alloy with multimodal twinning",
+    "url": "https://www.tandfonline.com/doi/abs/10.1080/21663831.2019.1595763",
+    "authors": "Jinyong Zhang, Fan Sun, Zheng Chen, **Yang Yang**, Baolong Shen, Ju Li and Frédéric Prima",
+    "journal": "Materials Research Letters",
+    "citation": "7 (6), 251–257 (2019)",
+    "year": 2019,
+    "topics": [
+      "extreme"
+    ],
+    "image": "pubs/Zhang2019SunMRL.jpg"
+  },
+  {
+    "id": 10,
+    "title": "More Efficient and Accurate Simulations of Primary Radiation Damage in Materials with Nanosized Microstructural Features or Ion Beam",
+    "url": "https://link.springer.com/referenceworkentry/10.1007/978-3-319-50257-1_115-1",
+    "authors": "Ju Li, **Yang Yang**, and Michael P. Short",
+    "journal": "Handbook of Materials Modeling",
+    "citation": "Vol. 2 (eds W. Andreoni, S. Yip), Springer, 2381–2412 (2018)",
+    "year": 2018,
+    "topics": [
+      "methods"
+    ],
+    "image": "pubs/Li18YangHandbook.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Liquid-Like, Self-Healing Aluminum Oxide during Deformation at Room Temperature",
+    "url": "http://li.mit.edu/Archive/Papers/18/Yang18KushimaNL.pdf",
+    "authors": "**Yang Yang**, Akihiro Kushima, Weizhong Han, Huolin Xin and Ju Li",
+    "journal": "Nano Letters",
+    "citation": "18, 2492–2497 (2018)",
+    "year": 2018,
+    "topics": [
+      "methods"
+    ],
+    "image": "pubs/Yang18KushimaNL.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Nano-beam and nano-target effects in ion radiation",
+    "url": "http://li.mit.edu/Archive/Papers/18/Yang18LiNanoscale.pdf",
+    "authors": "**Yang Yang**, Yong Gang Li, Michael P. Short, Chung-Soo Kim, Karl K. Berggren and Ju Li",
+    "journal": "Nanoscale",
+    "citation": "10, 1598–1606 (2018)",
+    "year": 2018,
+    "topics": [
+      "methods"
+    ],
+    "image": "pubs/Yang18LiNanoscale.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Bimetallic nanoparticle oxidation in three dimensions by chemically sensitive electron tomography and in situ transmission electron microscopy",
+    "url": "http://li.mit.edu/Stuff/YangYang/Upload/Xia18YangAN.pdf",
+    "authors": "Weiwei Xia, **Yang Yang**, Qingping Meng, Zhiping Deng, Mingxing Gong, Jie Wang, Deli Wang, Yimei Zhu, Litao Sun, Feng Xu, Ju Li and Huolin Xin",
+    "journal": "ACS Nano",
+    "citation": "12, 7866–7874 (2018)",
+    "year": 2018,
+    "topics": [
+      "methods"
+    ],
+    "image": "pubs/Xia18YangAN.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Monte Carlo simulation of PKA distribution along nanowires under ion radiation",
+    "url": "https://doi.org/10.1016/j.nucengdes.2018.09.001",
+    "authors": "**Yang Yang**, Michael P. Short, and Ju Li",
+    "journal": "Nuclear Engineering and Design",
+    "citation": "340, 300–307 (2018)",
+    "year": 2018,
+    "topics": [
+      "methods",
+      "extreme"
+    ],
+    "image": "pubs/Yang2018ShortNED.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Ion radiation albedo effect: influence of surface roughness on ion implantation and sputtering of materials",
+    "url": "http://li.mit.edu/Archive/Papers/17/Li17YangNF.pdf",
+    "authors": "Yong Gang Li, **Yang Yang**, Michael P. Short, Ze Jun Ding, Zhi Zeng and Ju Li",
+    "journal": "Nuclear Fusion",
+    "citation": "57, 016038 (2017)",
+    "year": 2017,
+    "topics": [
+      "extreme"
+    ],
+    "image": "pubs/Li17YangNF.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Dispersion of carbon nanotubes in aluminum improves radiation resistance",
+    "url": "http://li.mit.edu/Archive/Papers/16/So16ChenNE.pdf",
+    "authors": "Kang Pyo So, Di Chen, Akihiro Kushima, Mingda Li, Sangtae Kim, **Yang Yang**, Ziqiang Wang, Jong Gil Park, Young Hee Lee, Rafael I. Gonzalez, Miguel Kiwi, Eduardo M. Bringa, Lin Shao and Ju Li",
+    "journal": "Nano Energy",
+    "citation": "22, 319–327 (2016)",
+    "year": 2016,
+    "topics": [
+      "extreme"
+    ],
+    "image": "pubs/So16ChenNE.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Portrait and Classification of Individual Haze Particulates",
+    "url": "http://file.scirp.org/pdf/JEP_2016092919462083.pdf",
+    "authors": "Yuan Li, Minshuai Ding, **Yang Yang**, Pengcheng Zhang, Yao Li, Yuecun Wang, Longchao Huang, Pingjiong Yang, Ming Wang, Xiao Sha, Yameng Xu, Chaowei Guo, and Zhiwei Shan",
+    "journal": "Journal of Environmental Protection",
+    "citation": "7, 1355–1379 (2016)",
+    "year": 2016,
+    "topics": [
+      "sustain"
+    ],
+    "image": "pubs/Li16DingJEP.jpg"
+  },
+  {
+    "id": 2,
+    "title": "IM3D: A parallel Monte Carlo code for efficient simulations of primary radiation displacements and damage in 3D geometry",
+    "url": "http://li.mit.edu/Archive/Papers/15/Li15YangSR.pdf",
+    "authors": "Yong Gang Li, **Yang Yang**, Michael P. Short, Ze Jun Ding, Zhi Zeng and Ju Li",
+    "journal": "Scientific Reports",
+    "citation": "5, 18130 (2015)",
+    "year": 2015,
+    "topics": [
+      "methods",
+      "extreme"
+    ],
+    "image": "pubs/Li15YangSR.jpg"
+  },
+  {
+    "id": 1,
+    "title": "Applications of Transient Grating Spectroscopy to Radiation Materials Science",
+    "url": "https://link.springer.com/article/10.1007/s11837-015-1496-3",
+    "authors": "Michael P. Short, Cody A. Dennett, Sara E. Ferry, **Yang Yang**, Vikash K. Mishra, Jeffrey K. Eliason, Alejandro Vega-Flick, Alexei A. Maznev, and Keith A. Nelson",
+    "journal": "JOM",
+    "citation": "67 (8), 1840–1848 (2015)",
+    "year": 2015,
+    "topics": [
+      "methods"
+    ],
+    "image": "pubs/Short15DennettJOM.jpg"
+  }
+]

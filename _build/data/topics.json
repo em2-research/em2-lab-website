@@ -1,0 +1,44 @@
+[
+  {
+    "id": "extreme",
+    "label": "Extreme-environment materials: radiation, corrosion, mechanics",
+    "short": "Extreme environments",
+    "color": "#f5a524"
+  },
+  {
+    "id": "ordering",
+    "label": "Local chemical ordering and high-entropy materials",
+    "short": "Chemical ordering & high-entropy",
+    "color": "#62cfe0"
+  },
+  {
+    "id": "lowdim",
+    "label": "Low-dimensional and nanoelectronic materials",
+    "short": "Low-dimensional & nanoelectronics",
+    "color": "#5f9df7"
+  },
+  {
+    "id": "energy",
+    "label": "Energy and catalysis",
+    "short": "Energy & catalysis",
+    "color": "#6fd08c"
+  },
+  {
+    "id": "methods",
+    "label": "Characterization and simulation methods",
+    "short": "Characterization & simulation",
+    "color": "#a895f5"
+  },
+  {
+    "id": "sustain",
+    "label": "Sustainable and bio-inspired materials, environmental protection",
+    "short": "Sustainable materials",
+    "color": "#c9d463"
+  },
+  {
+    "id": "quantum",
+    "label": "Quantum and photonic materials",
+    "short": "Quantum & photonic",
+    "color": "#ee86b7"
+  }
+]

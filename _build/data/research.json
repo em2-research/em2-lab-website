@@ -1,0 +1,163 @@
+{
+  "intro": {
+    "title": "Seeing the invisible in materials",
+    "text": [
+      "Our research integrates advanced electron microscopy with materials science, mechanics, physics, chemistry and sustainability to address pressing challenges in energy, environment and technology.",
+      "We develop quantitative in situ TEM and 4D-STEM to map strain and defects and to reveal the mechanisms of chemical ordering, deformation, irradiation damage and molten-salt corrosion. We bring the same microscopy to interdisciplinary research on 2D electronics, electro-optic thin films, battery electrodes and electrocatalytic materials, and we are developing automated and AI-driven TEM workflows for quantitative materials characterization."
+    ]
+  },
+  "directions": [
+    {
+      "id": "extreme-environments",
+      "topic": "extreme",
+      "core": true,
+      "kicker": "Radiation · corrosion · mechanics",
+      "title": "Extreme-environment materials",
+      "card": "Defect dynamics, irradiation effects, mechanical behavior and corrosion in structural materials and nanostructures.",
+      "summary": "Structural materials in reactors and other harsh service conditions face heat, corrosive media, radiation and stress together. We study defect dynamics, irradiation effects, mechanical behavior and corrosion-induced grain boundary migration in structural materials and nanostructures, and deformation and twinning in titanium alloys.",
+      "findings": [
+        "**Wormhole corrosion.** Molten salt can tunnel through a Ni–Cr alloy along percolating one-dimensional paths instead of advancing as a front. *Nature Communications* (2023).",
+        "**Radiation that slows corrosion.** Proton irradiation decelerates intergranular corrosion of Ni–Cr alloys in molten salt, and corrosion and irradiation together change grain boundary strength. *Nature Communications* (2020), *Materials & Design* (2025).",
+        "**Radiation-tolerant composites.** Dispersing carbon nanotubes in aluminum greatly reduces radiation damage. *Nano Energy*, *Acta Materialia*.",
+        "**Stretching diamond.** Microfabricated diamond bridges sustain large, uniform tensile elastic strain, up to 9.7% at maximum. *Science* (2021).",
+        "**Stress and irradiation together.** Applied load alters how extended defects form under irradiation, and ion beams leave hydrostatic and shear residual stresses that can be described as Eshelby transformations. *Acta Materialia*, *Extreme Mechanics Letters* (2023).",
+        "**Titanium alloys.** Multimodal and hierarchical twinning make metastable beta titanium alloys strong, ductile and tolerant of strain localization. *Materials Research Letters* (2019, 2020)."
+      ],
+      "card_image": "diamond.jpg",
+      "figures": [
+        { "image": "Yang23NC.jpg", "caption": "Corrosion morphologies by dimension. One-dimensional wormhole corrosion joins the familiar 2D and 3D modes.", "pub": 28 },
+        { "image": "diamond.jpg", "dark": true, "hover": "ESE.gif", "caption": "A microfabricated diamond nanorod array pulled in tension inside the microscope.", "pub": 21 }
+      ],
+      "pubs": [28, 16, 49, 21, 19, 27]
+    },
+    {
+      "id": "chemical-ordering",
+      "topic": "ordering",
+      "core": true,
+      "kicker": "Short-range order · high-entropy alloys and oxides",
+      "title": "Local chemical ordering and high-entropy materials",
+      "card": "Short-range order, rejuvenation and mechanical behavior in high- and medium-entropy alloys.",
+      "summary": "High- and medium-entropy alloys mix several elements in near-equal amounts, yet their atoms still prefer certain neighbours. We study short-range order, rejuvenation and mechanical behavior in high-entropy, medium-entropy and refractory alloys, together with atomic-scale phase separation and solute clustering and the synthesis and properties of high-entropy functional materials.",
+      "findings": [
+        "**It is everywhere.** Significant short-range order already forms during solidification, which makes it ubiquitous in many multi-principal element alloys. *Nature Communications* (2024).",
+        "**Deformation erases it.** Slip reduces short-range order locally. This rejuvenation is the origin of planar defects in CrCoNi and helps explain the alloy's damage tolerance. *Nature Communications* (2024).",
+        "**What it couples to.** With modeling collaborators we follow how short-range order interacts with grain boundaries under irradiation, with planar faults and dislocations, and with hydrogen. *Materials Research Letters*, *Physical Review B*, *npj Computational Materials* (2026).",
+        "**High-entropy functional materials.** Direct laser synthesis and patterning of high-entropy oxides, and high-entropy borates with broadband luminescence and large nonlinear optical properties. *Materials Research Express* (2023), *Advanced Functional Materials* (2026)."
+      ],
+      "card_image": "site/sro-pour.jpg",
+      "figures": [
+        { "image": "site/sro-pour.jpg", "dark": true, "caption": "Short-range order sets in as the alloy solidifies.", "pub": 37 },
+        { "image": "Han24NC.jpg", "caption": "Cyclic loading inside the microscope: the diffraction signal from short-range order in a medium-entropy alloy weakens as loading cycles accumulate.", "pub": 37 }
+      ],
+      "pubs": [37, 34, 57, 62, 60, 18]
+    },
+    {
+      "id": "methods",
+      "topic": "methods",
+      "core": true,
+      "kicker": "In situ TEM · 4D-STEM · Monte Carlo simulation",
+      "title": "Characterization and simulation methods",
+      "card": "In situ microscopy and 4D-STEM for strain, vacancies and defects, and fully 3D Monte Carlo simulation of radiation damage.",
+      "summary": "We develop and apply in situ microscopy and 4D-STEM to characterize strain, vacancies, defects, deformation and reactions, and fully three-dimensional Monte Carlo simulations of radiation damage. We are now building automated and AI-driven TEM workflows for quantitative materials characterization.",
+      "findings": [
+        "**Vacancy mapping.** Quantitative vacancy mapping that integrates 4D-STEM with DFT modeling, at a resolution at least 10,000 times higher than conventional techniques. It located where wormhole corrosion incubates. *Nature Communications* (2023).",
+        "**Mapping during gas–solid reactions.** Nanometre-resolution strain and orientation maps in a temperature-controlled gas environment, by combining a MEMS closed-cell holder, precession electron diffraction and a direct electron detector. *Nano Today* (2025).",
+        "**Defects and strain in one field of view.** Energy-filtered 4D-STEM separates matrix, stacking-fault and twin signals and maps planar defects together with strain. *Nature Communications* (2024).",
+        "**In situ TEM in reactive gas.** Direct observation, at atomic resolution, of the liquid-like superplasticity of native aluminum oxide in oxygen, and chemically sensitive 3D electron tomography of Ni–Fe nanoparticle oxidation. *Nano Letters* (2018), *ACS Nano* (2018).",
+        "**IM3D.** An MPI-parallelized, fully three-dimensional Monte Carlo program for ion irradiation in solids. It revealed the nanoscale size effect of ion implantation, with implications for nanodevice fabrication. *Scientific Reports* (2015), *Nanoscale* (2018)."
+      ],
+      "card_image": "site/nbed.jpg",
+      "figures": [
+        { "image": "NC_24_rejuvenation.jpg", "caption": "Energy-filtered 4D-STEM on a push-to-pull MEMS device: nano-beam diffraction patterns are classified into matrix, stacking fault and twin, then mapped with strain.", "pub": 34 },
+        { "image": "NanoToday25.jpg", "caption": "From 4D-STEM to precession-assisted 4D-STEM in a gas cell.", "pub": 46 },
+        { "image": "site/tomography.jpg", "dark": true, "hover": "oxidation.gif", "caption": "Electron tomography of Ni–Fe nanoparticles during oxidation, reconstructed in three dimensions.", "pub": 7 },
+        { "image": "im3d.jpg", "dark": true, "hover": "im3d.gif", "caption": "IM3D simulation of an ion beam (yellow) striking a nanoscale target.", "pub": 2 }
+      ],
+      "links": [{ "label": "IM3D code and documentation", "url": "http://li.mit.edu/im3d/" }],
+      "pubs": [46, 34, 28, 9, 7, 2, 8, 20]
+    },
+    {
+      "id": "low-dimensional",
+      "topic": "lowdim",
+      "kicker": "2D materials · transistors · 3D integration",
+      "title": "Low-dimensional and nanoelectronic materials",
+      "card": "2D materials growth, transistors, sensors, nanofabrication and integration architectures.",
+      "summary": "With collaborators who grow the materials and build the devices, we contribute electron microscopy to advances in 2D materials growth, transistors, sensors, nanofabrication and integration architectures, with implications for next-generation electronics.",
+      "findings": [
+        "**3D chips from 2D semiconductors.** Monolithic three-dimensional integration of two-dimensional transistors and a computer built from 2D materials. *Nature* (2024, 2025), *Nature Nanotechnology* (2024), *Nature Electronics* cover (2024).",
+        "**2D hard masks.** Two-dimensional crystalline hard masks for high-aspect-ratio nanofabrication. *Nature Materials* cover (2026).",
+        "**Scaled transistors.** High-performance p-type transistors and MoS₂ transistors with channel and contact lengths below 35 nm. *Nature Electronics*.",
+        "**Ribbons, nanowires and sensors.** Atomically thin quantum nanoribbons grown from nanoalloy seeds, soft vibration sensors made of metal dichalcogenide ribbon networks, and anomalous thermal transport in Eshelby twisted van der Waals nanowires. *Nature Communications* (2024), *Science Advances* (2026), *Nature Materials* (2025)."
+      ],
+      "card_image": "site/3d-integration.jpg",
+      "figures": [
+        { "image": "site/3d-integration.jpg", "dark": true, "caption": "Three-dimensional integration of two-dimensional transistors. Illustration: Elizabeth Flores-Gomez Murray, Penn State Materials Research Institute.", "pub": 33 },
+        { "image": "Pranavram2026NM.jpg", "caption": "High-aspect-ratio silicon structures patterned with two-dimensional crystalline hard masks.", "pub": 55 }
+      ],
+      "pubs": [33, 48, 55, 39, 36, 43]
+    },
+    {
+      "id": "energy",
+      "topic": "energy",
+      "kicker": "Batteries · electrocatalysis",
+      "title": "Energy and catalysis",
+      "card": "Nanoscale characterization for battery materials, electrocatalysis and sustainable energy technologies.",
+      "summary": "We contribute nanoscale characterization to battery materials, electrocatalysis and sustainable energy technologies.",
+      "findings": [
+        "**Cathodes.** Integrated rocksalt–polyanion cathodes with excess lithium and stabilized cycling, and gradient Li-rich oxide cathode particles immunized against oxygen release. *Nature Energy* cover (2024), *Nature Energy* (2019).",
+        "**Fast-charging anodes.** Pre-zeolite framework anodes for high-rate lithium-ion batteries. *Energy & Environmental Science*.",
+        "**Lithium supply.** Direct extraction of lithium from ores by electrochemical leaching. *Nature Communications* (2024).",
+        "**Electrocatalysis.** Single-atom TiOxCy electrocatalytic membranes made by electric field–confined synthesis. *Science Advances* (2025)."
+      ],
+      "card_image": "site/lithium-leaching.jpg",
+      "figures": [
+        { "image": "Zhang24HanNC.jpg", "caption": "Electrochemical leaching of lithium from spodumene ore.", "pub": 35 },
+        { "image": "EES_2022.jpg", "caption": "Stacking faults and local strain mapped in a Wadsley–Roth oxide anode crystal.", "pub": 25 }
+      ],
+      "pubs": [38, 13, 25, 35, 44, 14]
+    },
+    {
+      "id": "sustainable",
+      "topic": "sustain",
+      "kicker": "Biomass · water · resources · air",
+      "title": "Sustainable and bio-inspired materials",
+      "card": "Biomass and waste turned into acoustic materials, water purification, lithium extraction and airborne particulates.",
+      "summary": "Research on converting biomass and waste into functional acoustic materials, electrocatalytic water purification, electrochemical lithium extraction and airborne particulate characterization.",
+      "findings": [
+        "**From mushrooms to acoustics.** Mycelium-based composites grown on spent mushroom substrate absorb sound. *Applied Acoustics*.",
+        "**Cleaner water.** Electrocatalytic membranes for water purification. *Science Advances* (2025).",
+        "**Lithium extraction.** Electrochemical leaching takes lithium directly from ore. *Nature Communications* (2024).",
+        "**What is in haze.** Portrait and classification of individual airborne particulates. *Journal of Environmental Protection* (2016)."
+      ],
+      "card_image": "site/mycelium.jpg",
+      "figures": [
+        { "image": "Yun2025.jpg", "caption": "From spent mushroom substrate to a sound-absorbing biomaterial.", "pub": 50 },
+        { "image": "Gao25SA.jpg", "caption": "Schematic of the single-atom TiOxCy electrocatalytic membrane.", "pub": 44 }
+      ],
+      "pubs": [50, 44, 35, 3]
+    },
+    {
+      "id": "quantum-photonic",
+      "topic": "quantum",
+      "kicker": "Electro-optic films · nonlinear optics",
+      "title": "Quantum and photonic materials",
+      "card": "Cryogenic electro-optic thin films, silicon-integrated electro-optic materials and high-entropy optical crystals.",
+      "summary": "Research on cryogenic electro-optic thin films for quantum technologies, silicon-integrated electro-optic materials, and high-entropy crystals with broadband luminescence and nonlinear optical properties.",
+      "findings": [
+        "**Cryogenic electro-optics.** A strain-stabilized metastable phase gives BaTiO₃ thin films a colossal electro-optic response at cryogenic temperature. *Advanced Materials*.",
+        "**On silicon.** Epitaxially integrated electro-optic KNbO₃ thin films on silicon. *Advanced Materials* (2026).",
+        "**High-entropy borates.** Wide-bandgap high-entropy borates with broadband luminescence and large nonlinear optical properties. *Advanced Functional Materials* (2026)."
+      ],
+      "card_image": "site/borate-stem.jpg",
+      "figures": [
+        { "image": "Saugata2026.jpg", "caption": "Crystal structure and atomic-resolution STEM image of a high-entropy borate.", "pub": 54 }
+      ],
+      "pubs": [51, 63, 54]
+    }
+  ],
+  "legacy_redirects": {
+    "Extreme-environments": "extreme-environments",
+    "Extreme-materials": "extreme-environments",
+    "Modeling": "methods"
+  }
+}
