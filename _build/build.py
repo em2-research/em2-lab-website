@@ -529,7 +529,7 @@ def build_home(ctx):
     <div class="section-head">
       <p class="eyebrow">Research</p>
       <h2 id="research-h">What the atoms do when materials are pushed to the limit</h2>
-      <p>Our core work is on extreme environments, chemical ordering and the methods to see both. The same microscopy supports collaborations in electronics, energy, sustainability and photonics.</p>
+      <p>Our core research focuses on materials in extreme environments, high-performance materials, and methods to reveal their structure and behavior at the nanoscale and atomic scale. The same microscopy supports collaborations in electronics, energy, sustainability and photonics.</p>
     </div>
     <div class="dir-grid">{dirs}</div>
     <div class="dir-grid dir-grid-small">{more_dirs}</div>
