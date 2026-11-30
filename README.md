@@ -26,7 +26,7 @@ git add -A && git commit -m "Add new paper" && git push
 | Journal covers | `_build/data/covers.json` |
 | Join us and Teaching text | `_build/data/pages.json` |
 | Facilities page (instruments and holders) | `_build/data/facilities.json` |
-| Film page text and credits | `film` in `_build/data/pages.json`; the video is `assets/video/em2-lab-film.mp4`, the interactive version `film/interactive.html` |
+| Film page text and credits | `film` in `_build/data/pages.json`; the YouTube video ID is `film.youtube_id` (loaded only after Play is clicked), the interactive version `film/interactive.html` |
 | Honors and awards, awards to group members, contact details, home page picks | `_build/data/site.json` |
 | Research areas used to group publications, and their colours | `_build/data/topics.json` |
 

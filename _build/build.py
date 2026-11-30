@@ -503,8 +503,8 @@ def build_home(ctx):
       <h1><b>E</b>lectron <b>M</b>icroscopy <span>for</span> <b>E</b>xtreme <b>M</b>aterials</h1>
       <p class="lede">{esc(SITE['lede'])}</p>
       <p class="cta">
-        <a class="btn btn-solid" href="{ctx.href('Research/')}">Explore our research</a>
-        <a class="btn btn-film" href="{ctx.href('film/')}"><span aria-hidden="true">▶</span> Watch the film</a>
+        <a class="btn btn-solid" href="{ctx.href('film/')}"><span aria-hidden="true">▶</span> Watch the film</a>
+        <a class="btn" href="{ctx.href('Research/')}">Explore our research</a>
         <a class="btn" href="{ctx.href('Publication/')}">Publications</a>
         <a class="btn" href="{ctx.href('Join-us/')}">Join us</a>
       </p>
@@ -604,7 +604,7 @@ def film_player(ctx, cover, alt, caption=""):
     """The film behind a cover picture: nothing of the video is fetched until the button is pressed."""
     cap = f"<figcaption>{esc(caption)}</figcaption>" if caption else ""
     return f"""<figure class="film-player">
-      <div class="film-stage" data-video="{ctx.asset(PAGES['film']['video'])}">
+      <div class="film-stage" data-youtube="{esc(PAGES['film']['youtube_id'])}">
         <img src="{ctx.img(cover)}" alt="{esc(alt)}" width="1600" height="900" decoding="async">
         <button type="button" class="film-play" aria-label="Play the film (1 minute 37 seconds, with sound)"><span class="film-play-icon" aria-hidden="true"></span><span>Play the film · 1:37</span></button>
       </div>{cap}</figure>"""
@@ -959,7 +959,7 @@ def main():
         for target, build in builders.items():
             written.append(write(PREVIEW_PAGES[target], build(Ctx(0))))
         shutil.copy(ROOT / "film" / "interactive.html", OUT / "film-interactive.html")
-        for folder in ("assets/css", "assets/js", "assets/fonts", "assets/video"):
+        for folder in ("assets/css", "assets/js", "assets/fonts"):
             shutil.copytree(ROOT / folder, OUT / folder, dirs_exist_ok=True)
         shutil.copy(ROOT / "_build" / "preview-nav.js", OUT / "assets/js/preview-nav.js")
         used = set()                       # copy only the images the pages actually reference

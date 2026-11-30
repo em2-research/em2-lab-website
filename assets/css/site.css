@@ -482,8 +482,8 @@ a.more:hover,a:hover .more{color:var(--glow-hi)}
 /* ---- the film: cover first, video on demand ---- */
 .film-player{margin:0;border:1px solid var(--rule-soft);border-radius:var(--r);overflow:hidden;background:#000}
 .film-stage{position:relative;aspect-ratio:16/9;background:#000}
-.film-stage img,.film-stage video{display:block;width:100%;height:100%;object-fit:cover}
-.film-stage video{object-fit:contain}
+.film-stage img,.film-stage iframe{display:block;width:100%;height:100%;object-fit:cover}
+.film-stage iframe{border:0}
 .film-play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;border:0;cursor:pointer;color:#fff;background:linear-gradient(rgba(5,7,10,.1),rgba(5,7,10,.52));font:500 .8rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;transition:background .2s}
 .film-play:hover{background:linear-gradient(rgba(5,7,10,.04),rgba(5,7,10,.4))}
 .film-play-icon{position:relative;width:clamp(62px,8vw,92px);aspect-ratio:1;border-radius:50%;border:1.5px solid rgba(255,255,255,.88);background:rgba(8,10,14,.45);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);transition:transform .2s,border-color .2s}

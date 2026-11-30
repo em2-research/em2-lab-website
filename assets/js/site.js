@@ -116,17 +116,22 @@
     }
   }
 
-  // the film: its cover is a picture; the video file is only fetched when the button is pressed
+  // Create the YouTube iframe only after an explicit play click.
   document.addEventListener('click', function (e) {
     var btn = e.target.closest ? e.target.closest('.film-play') : null;
     if (!btn) return;
-    var stage = btn.closest('.film-stage'), img = stage.querySelector('img'), v = document.createElement('video');
-    v.controls = true; v.autoplay = true; v.playsInline = true; v.preload = 'auto';
-    if (img) v.poster = img.currentSrc || img.src;
-    v.src = stage.getAttribute('data-video');
-    stage.textContent = ''; stage.appendChild(v); stage.classList.add('is-playing');
-    var p = v.play(); if (p && p.catch) p.catch(function () { /* the controls are there */ });
-    v.focus();
+    var stage = btn.closest('.film-stage');
+    var id = stage.getAttribute('data-youtube');
+    if (!/^[A-Za-z0-9_-]{11}$/.test(id || '')) return;
+    var player = document.createElement('iframe');
+    player.title = '(EM)² Lab — From campus to atom';
+    player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    player.allowFullscreen = true;
+    player.referrerPolicy = 'strict-origin-when-cross-origin';
+    player.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&rel=0';
+    stage.replaceChildren(player);
+    stage.classList.add('is-playing');
+    player.focus();
   });
 
   window.EM2 = { init: init };
