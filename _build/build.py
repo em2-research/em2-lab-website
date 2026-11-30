@@ -503,7 +503,7 @@ def build_home(ctx):
       <h1><b>E</b>lectron <b>M</b>icroscopy <span>for</span> <b>E</b>xtreme <b>M</b>aterials</h1>
       <p class="lede">{esc(SITE['lede'])}</p>
       <p class="cta">
-        <a class="btn btn-solid" href="{ctx.href('film/')}"><span aria-hidden="true">▶</span> Watch the film</a>
+        <a class="btn btn-solid" href="{ctx.href('film/')}?play=1"><span aria-hidden="true">▶</span> Watch the film</a>
         <a class="btn" href="{ctx.href('Research/')}">Explore our research</a>
         <a class="btn" href="{ctx.href('Publication/')}">Publications</a>
         <a class="btn" href="{ctx.href('Join-us/')}">Join us</a>

@@ -116,11 +116,9 @@
     }
   }
 
-  // Create the YouTube iframe only after an explicit play click.
-  document.addEventListener('click', function (e) {
-    var btn = e.target.closest ? e.target.closest('.film-play') : null;
-    if (!btn) return;
-    var stage = btn.closest('.film-stage');
+  // The home-page film link carries the viewer's explicit request to play.
+  function playFilm(stage) {
+    if (!stage || stage.querySelector('iframe')) return;
     var id = stage.getAttribute('data-youtube');
     if (!/^[A-Za-z0-9_-]{11}$/.test(id || '')) return;
     var player = document.createElement('iframe');
@@ -132,7 +130,14 @@
     stage.replaceChildren(player);
     stage.classList.add('is-playing');
     player.focus();
+  }
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('.film-play') : null;
+    if (btn) playFilm(btn.closest('.film-stage'));
   });
+  if (new URLSearchParams(location.search).get('play') === '1') {
+    playFilm(document.querySelector('.film-stage'));
+  }
 
   window.EM2 = { init: init };
   init();
