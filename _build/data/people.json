@@ -74,6 +74,26 @@
           "photo_alt": "Yingxin-1.jpg"
         }
       ]
+    },
+    {
+      "id": "undergrads",
+      "title": "Undergraduate Researchers (Thesis Projects)",
+      "members": [
+        {
+          "name": "Sydney Traub",
+          "background": "Mechanical Engineering & Schreyer Honors College",
+          "research": "Strain Correction in 4D-STEM",
+          "photo": "Sydney-Traub.jpg",
+          "photo_alt": "Sydney-Traub-hover.jpg"
+        },
+        {
+          "name": "Ekaterina Kuzmenko",
+          "background": "Mechanical Engineering",
+          "research": "TEM Image Denoising",
+          "photo": "Ekaterina-Kuzmenko.jpg",
+          "photo_alt": "Ekaterina-Kuzmenko-hover.jpg"
+        }
+      ]
     }
   ],
   "alumni": [
