@@ -1,18 +1,6 @@
 [
   {
     "id": 66,
-    "title": "Scalable edge contacts for two-dimensional semiconductors using atomic layer deposition",
-    "url": "https://doi.org/10.1038/s41928-026-01736-8",
-    "authors": "Ziheng Chen, Muhtasim Ul Karim Sadaf, Soyeon Lee, **Lei Ding**, Chan-Wen Chiu, Chen Chen, Selena L. Lamborn, Tarun K. Agarwal, Michael Curtis, David Estrada, Bangzhi Liu, Christof Mauder, Emre Yengel, Alex Henning, Salim El Kazzi, Suzanne E. Mohney, **Yang Yang**, Joan M. Redwing, and Saptarshi Das",
-    "journal": "Nature Electronics",
-    "citation": "(2026)",
-    "year": 2026,
-    "topics": [
-      "lowdim"
-    ]
-  },
-  {
-    "id": 65,
     "title": "Anomalous bulk dealloying below the parting limit",
     "url": "https://doi.org/10.48550/arXiv.2607.00246",
     "authors": "Weiyue Zhou, Hooman Gholamzadeh, **Lei Ding**, Kevin Daub, Mehdi Mosayebi, Travis Casagrande, **Yingxin Zhu**, Miaomiao Jin, Mark R. Daymond, **Yang Yang**, Michael P. Short, and Suraj Y. Persaud",
@@ -23,6 +11,18 @@
       "extreme"
     ],
     "status": "preprint"
+  },
+  {
+    "id": 65,
+    "title": "Scalable edge contacts for two-dimensional semiconductors using atomic layer deposition",
+    "url": "https://doi.org/10.1038/s41928-026-01736-8",
+    "authors": "Ziheng Chen, Muhtasim Ul Karim Sadaf, Soyeon Lee, **Lei Ding**, Chan-Wen Chiu, Chen Chen, Selena L. Lamborn, Tarun K. Agarwal, Michael Curtis, David Estrada, Bangzhi Liu, Christof Mauder, Emre Yengel, Alex Henning, Salim El Kazzi, Suzanne E. Mohney, **Yang Yang**, Joan M. Redwing, and Saptarshi Das",
+    "journal": "Nature Electronics",
+    "citation": "(2026)",
+    "year": 2026,
+    "topics": [
+      "lowdim"
+    ]
   },
   {
     "id": 64,
