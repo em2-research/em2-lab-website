@@ -133,6 +133,15 @@
   },
   {
     "section": "institutional",
+    "title": "New way to connect ultrathin transistors could fit more computing power on a chip",
+    "outlet": "Penn State News",
+    "url": "https://www.psu.edu/news/research/story/new-way-connect-ultrathin-transistors-could-fit-more-computing-power-chip",
+    "date": "17 Dec 2026",
+    "pub": 65,
+    "badge": "Penn State News"
+  },
+  {
+    "section": "institutional",
     "title": "Atom-thin material could help solve chip manufacturing problem",
     "outlet": "Penn State News",
     "url": "https://www.psu.edu/news/materials-research-institute/story/atom-thin-material-could-help-solve-chip-manufacturing-problem",
@@ -349,6 +358,16 @@
     "url": "https://ceramics.org/ceramic-tech-today/stretching-the-possibilities-bendable-single-crystalline-diamonds-hold-potential-for-next-generation-electronics/",
     "pub": 21,
     "badge": "Ceramic Tech Today"
+  },
+  {
+    "section": "journalism",
+    "title": "Penn State Team Grows Edge Electrodes on 2D Semiconductors, Contacting All Three Stacked Layers",
+    "authors": "Y. Kobayashi",
+    "outlet": "XenoSpectrum",
+    "url": "https://xenospectrum.com/en/stacked-semiconductor-edge-contacts/",
+    "date": "18 Dec 2026",
+    "pub": 65,
+    "badge": "XenoSpectrum"
   },
   {
     "section": "journalism",

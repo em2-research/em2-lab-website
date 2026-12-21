@@ -85,6 +85,7 @@
       "summary": "With collaborators who grow the materials and build the devices, we contribute electron microscopy to advances in 2D materials growth, transistors, sensors, nanofabrication and integration architectures, with implications for next-generation electronics.",
       "findings": [
         "**3D chips from 2D semiconductors.** Monolithic three-dimensional integration of two-dimensional transistors and a computer built from 2D materials. *Nature* (2024, 2025), *Nature Nanotechnology* (2024), *Nature Electronics* cover (2024).",
+        "**Edge contacts for stacked transistors.** Cross-sectional electron microscopy showed that a single titanium nitride contact reached the edges of all three stacked MoS₂ sheets. *Nature Electronics* cover (2026).",
         "**2D hard masks.** Two-dimensional crystalline hard masks for high-aspect-ratio nanofabrication. *Nature Materials* cover (2026).",
         "**Scaled transistors.** High-performance p-type transistors and MoS₂ transistors with channel and contact lengths below 35 nm. *Nature Electronics*.",
         "**Ribbons, nanowires and sensors.** Atomically thin quantum nanoribbons grown from nanoalloy seeds, soft vibration sensors made of metal dichalcogenide ribbon networks, and anomalous thermal transport in Eshelby twisted van der Waals nanowires. *Nature Communications* (2024), *Science Advances* (2026), *Nature Materials* (2025)."
@@ -94,7 +95,7 @@
         { "image": "site/3d-integration.jpg", "dark": true, "caption": "Three-dimensional integration of two-dimensional transistors. Illustration: Elizabeth Flores-Gomez Murray, Penn State Materials Research Institute.", "pub": 33 },
         { "image": "Pranavram2026NM.jpg", "caption": "High-aspect-ratio silicon structures patterned with two-dimensional crystalline hard masks.", "pub": 55 }
       ],
-      "pubs": [33, 48, 55, 39, 36, 43]
+      "pubs": [65, 33, 48, 55, 39, 36, 43]
     },
     {
       "id": "energy",

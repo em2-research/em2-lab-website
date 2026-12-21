@@ -375,7 +375,7 @@ def pub_html(ctx, p, compact=False):
     <p class="pub-venue">{venue}</p>
     <ul class="pub-meta">{''.join(badges)}{chips}</ul>
   </div>
-  {fig}
+{'  ' + fig if fig else ''}
 </article>"""
 
 
