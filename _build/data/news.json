@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-21",
+    "category": "award",
+    "text": "[Penn State News](https://www.psu.edu/news/engineering/story/american-nuclear-society-names-penn-state-faculty-40-under-40-list) profiles Prof. Yang Yang, one of seven university faculty members on the American Nuclear Society’s 2026 *Nuclear News* 40 Under 40 list. He discusses how radiation and corrosion change materials at the atomic scale and why he wants to study materials for fusion energy."
+  },
+  {
     "date": "2026-12-17",
     "category": "research",
     "text": "The [December cover of *Nature Electronics*](https://www.nature.com/natelectron/volumes/9/issues/12) features a cross-sectional electron microscopy image by **Ziheng Chen**, **Muhtasim Ul Karim Sadaf** and **Lei Ding**. Our [paper](https://doi.org/10.1038/s41928-026-01736-8) shows how to grow electrical contacts along the edges of ultrathin semiconductors. [Penn State News](https://www.psu.edu/news/research/story/new-way-connect-ultrathin-transistors-could-fit-more-computing-power-chip) describes how one contact reached all three sheets in a stack."
