@@ -105,6 +105,7 @@
       "card": "Nanoscale characterization for battery materials, electrocatalysis and sustainable energy technologies.",
       "summary": "We contribute nanoscale characterization to battery materials, electrocatalysis and sustainable energy technologies.",
       "findings": [
+        "**Lithium salt cathodes.** Copper ions enable reversible anionic redox in lithium carbonate and lithium sulfate, allowing these inexpensive salts to store energy in rechargeable batteries. *Nature Materials* (2026).",
         "**Cathodes.** Integrated rocksalt–polyanion cathodes with excess lithium and stabilized cycling, and gradient Li-rich oxide cathode particles immunized against oxygen release. *Nature Energy* cover (2024), *Nature Energy* (2019).",
         "**Fast-charging anodes.** Pre-zeolite framework anodes for high-rate lithium-ion batteries. *Energy & Environmental Science*.",
         "**Lithium supply.** Direct extraction of lithium from ores by electrochemical leaching. *Nature Communications* (2024).",
@@ -115,7 +116,7 @@
         { "image": "Zhang24HanNC.jpg", "caption": "Electrochemical leaching of lithium from spodumene ore.", "pub": 35 },
         { "image": "EES_2022.jpg", "caption": "Stacking faults and local strain mapped in a Wadsley–Roth oxide anode crystal.", "pub": 25 }
       ],
-      "pubs": [38, 13, 25, 35, 44, 14]
+      "pubs": [66, 38, 13, 25, 35, 44, 14]
     },
     {
       "id": "sustainable",

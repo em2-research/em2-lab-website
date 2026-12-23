@@ -1,6 +1,6 @@
 [
   {
-    "id": 66,
+    "id": 67,
     "title": "Anomalous bulk dealloying below the parting limit",
     "url": "https://doi.org/10.48550/arXiv.2607.00246",
     "authors": "Weiyue Zhou, Hooman Gholamzadeh, **Lei Ding**, Kevin Daub, Mehdi Mosayebi, Travis Casagrande, **Yingxin Zhu**, Miaomiao Jin, Mark R. Daymond, **Yang Yang**, Michael P. Short, and Suraj Y. Persaud",
@@ -11,6 +11,18 @@
       "extreme"
     ],
     "status": "preprint"
+  },
+  {
+    "id": 66,
+    "title": "Cu-ion implantation enables reversible anionic redox of Li₂CO₃ and Li₂SO₄ as lithium battery cathodes",
+    "url": "https://doi.org/10.1038/s41563-026-02818-w",
+    "authors": "Mingliang Yu, Jing Wang, Xiaolin Liu, Bo Li, Hongchang Hao, Hsin-Mei Kao, Jinghao Huang, Ankit Kumar Yadav, Nan Zhang, Weiran Zhang, Qiu Zhang, Tengrui Wang, Matthew Li, Mu-huai Lu, Min Soo Jung, Zhichen Xue, Yukio Cho, Min-Jae Kim, Guangxia Feng, Junyan Li, Yufei Yang, Ziang Jiang, **Yongwen Sun**, **Yang Yang**, Yiming Sui, Yaobin Xu, Zengqing Zhuo, Wanli Yang, Kyriakos C. Stylianou, Chih-Hung Chang, Zihua Zhu, Yingge Du, Chongmin Wang, Cheng Li, Chunsheng Wang, De-en Jiang, Xueli Zheng, Tongchao Liu, and Xiulei Ji",
+    "journal": "Nature Materials",
+    "citation": "Published online 7 December 2026",
+    "year": 2026,
+    "topics": [
+      "energy"
+    ]
   },
   {
     "id": 65,
